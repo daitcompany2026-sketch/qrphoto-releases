@@ -6,6 +6,8 @@ computer in front of you.
 
 This repository hosts download files only. There is no source code here.
 
+Download page: https://daitcompany2026-sketch.github.io/qrphoto-releases/
+
 ## Mac receiver
 
 |  |  |
@@ -39,8 +41,15 @@ name; the app itself opens and is listed as **QRPhoto**.
 
 ## Windows receiver
 
-The Windows receiver is not published in this repository yet. When it is, it will appear on
-the release page above.
+|  |  |
+| --- | --- |
+| File | `QRPhoto-Windows-Receiver.zip` (73 MB) |
+| Requires | 64-bit Windows 10 or 11 |
+| Direct download | https://github.com/daitcompany2026-sketch/qrphoto-releases/releases/download/v1.0.0/QRPhoto-Windows-Receiver.zip |
+| SHA-256 | `ae8a2ba4902643f37ffe24741dbf5ef2863a9a996de3191cfb4a2ddd9856c511` |
+
+1. Unzip the file and run `QRPhoto.exe`.
+2. If a warning appears, click **More info**, then **Run anyway**. For the firewall, click **Allow**.
 
 ## Documents
 
