@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QRPhoto – Download for Mac and Windows</title>
+<meta name="description" content="Copy iPhone photos and videos to your own computer over Wi-Fi.">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 20px;background:#e8fbf5;color:#0f1f1c;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic","Hiragino Sans","Yu Gothic UI",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{width:100%;max-width:760px;text-align:center}
+.logo{width:96px;height:96px;border-radius:22px;display:block;margin:0 auto 16px}
+h1{margin:0;font-size:34px;line-height:1.2}
+.lead{margin:8px 0 36px;font-size:18px;color:#42524e}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:72px;padding:12px 16px;border-radius:18px;background:#067a61;color:#fff;font-size:20px;font-weight:700;text-decoration:none}
+.btn:hover{background:#056550}
+.btn:focus-visible{outline:3px solid #0f1f1c;outline-offset:3px}
+ol{margin:16px 0 0;padding:0 4px 0 24px;text-align:left;font-size:15px;color:#42524e}
+li+li{margin-top:6px}
+:lang(ja) body,:lang(ja) li{word-break:normal}
+@media(max-width:600px){.cards{grid-template-columns:1fr;gap:32px}}
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="logo.png" alt="" width="96" height="96">
+  <h1>QRPhoto</h1>
+  <p class="lead" data-t="lead">Copy iPhone photos and videos to your own computer over Wi-Fi.</p>
+  <div class="cards">
+    <section>
+      <a class="btn" id="mac" data-t="mac" href="https://github.com/daitcompany2026-sketch/qrphoto-releases/releases/latest/download/QRPhoto-Mac-Receiver.zip">Download for Mac</a>
+      <ol>
+        <li data-t="mac1">Unzip it and move the app to your Applications folder.</li>
+        <li data-t="mac2">First time only: right-click the app and choose “Open”. If it is blocked, go to System Settings → Privacy &amp; Security → “Open Anyway”.</li>
+      </ol>
+    </section>
+    <section>
+      <a class="btn" id="win" data-t="win" href="https://github.com/daitcompany2026-sketch/qrphoto-releases/releases/latest/download/QRPhoto-Windows-Receiver.zip">Download for Windows</a>
+      <ol>
+        <li data-t="win1">Unzip it and run QRPhoto.exe.</li>
+        <li data-t="win2">If a warning appears, click “More info” → “Run anyway”. For the firewall, click “Allow”.</li>
+      </ol>
+    </section>
+  </div>
+</main>
+<script>
+(function () {
+  var text = {
+    ko: {
+      title: "QRPhoto – Mac·Windows 다운로드",
+      lead: "iPhone 사진과 영상을 Wi-Fi로 내 컴퓨터에 옮겨요.",
+      mac: "Mac 다운로드",
+      mac1: "압축을 풀고 앱을 응용 프로그램 폴더로 옮겨요.",
+      mac2: "처음 1회만 앱을 우클릭하고 ‘열기’를 눌러요. 막히면 시스템 설정 → 개인정보 보호 및 보안 → ‘그래도 열기’를 눌러요.",
+      win: "Windows 다운로드",
+      win1: "압축을 풀고 QRPhoto.exe를 실행해요.",
+      win2: "경고창이 뜨면 ‘추가 정보’ → ‘실행’을 눌러요. 방화벽은 ‘허용’을 눌러요."
+    },
+    ja: {
+      title: "QRPhoto – Mac・Windows ダウンロード",
+      lead: "iPhoneの写真と動画を、Wi-Fiで自分のパソコンに移せます。",
+      mac: "Mac版をダウンロード",
+      mac1: "解凍して、アプリを「アプリケーション」フォルダに移します。",
+      mac2: "初回のみ、アプリを右クリックして「開く」を選びます。開けないときは、システム設定 → プライバシーとセキュリティ →「このまま開く」を押します。",
+      win: "Windows版をダウンロード",
+      win1: "解凍して、QRPhoto.exe を実行します。",
+      win2: "警告が出たら「詳細情報」→「実行」を押します。ファイアウォールは「許可」を押します。"
+    }
+  };
+  var wanted = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
+  for (var i = 0; i < wanted.length; i++) {
+    var code = wanted[i].toLowerCase().split("-")[0];
+    if (code === "en") return;
+    if (!text[code]) continue;
+    document.documentElement.lang = code;
+    document.title = text[code].title;
+    document.querySelectorAll("[data-t]").forEach(function (el) {
+      el.textContent = text[code][el.getAttribute("data-t")];
+    });
+    return;
+  }
+})();
+</script>
+</body>
+</html>
