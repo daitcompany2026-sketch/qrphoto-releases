@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0B132B">
 <title>캐릭콜 (CharCall) · 내 아이 이름을 부르는 산타 영상통화</title>
-<meta name="description" content="산타가 아이 이름을 불러주며 실시간 영상통화해요. 지금 무료 체험 3회로 마법 같은 순간을 선물하세요. iPhone(iOS 16+) 지원.">
+<meta name="description" id="meta-desc" content="산타가 아이 이름을 불러주며 실시간 영상통화해요. 지금 무료 체험 3회로 마법 같은 순간을 선물하세요. iPhone(iOS 16+) 지원.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="캐릭콜 (CharCall) · 내 아이 이름을 부르는 산타 영상통화">
 <meta property="og:description" content="산타가 아이 이름을 불러주며 다정하게 대화해요. 첫 3회 통화 무료.">
@@ -300,7 +300,7 @@ footer a:focus-visible{outline:2px solid #F4A261;outline-offset:2px}
   <footer>
     <div>DAIT</div>
     <div>
-      <a href="https://charcall-test.onrender.com/privacy" target="_blank" rel="noopener">개인정보처리방침</a>
+      <a href="https://charcall-test.onrender.com/privacy" target="_blank" rel="noopener"><span data-ko>개인정보처리방침</span><span data-en>Privacy Policy</span></a>
       <span aria-hidden="true"> · </span>
       <span data-ko>문의: <a href="https://instagram.com/dait.company2026" target="_blank" rel="noopener">@dait.company2026</a></span>
       <span data-en>Contact: <a href="https://instagram.com/dait.company2026" target="_blank" rel="noopener">@dait.company2026</a></span>
@@ -313,14 +313,29 @@ footer a:focus-visible{outline:2px solid #F4A261;outline-offset:2px}
     ko: 'https://apps.apple.com/kr/app/id6839627598',
     en: 'https://apps.apple.com/us/app/charcall/id6839627598'
   };
+  var copy = {
+    ko: {
+      title: '캐릭콜 (CharCall) · 내 아이 이름을 부르는 산타 영상통화',
+      desc: '산타가 아이 이름을 불러주며 실시간 영상통화해요. 지금 무료 체험 3회로 마법 같은 순간을 선물하세요. iPhone(iOS 16+) 지원.'
+    },
+    en: {
+      title: 'CharCall · Santa Video-Calls Your Kid by Name',
+      desc: 'Real-time interactive video calls where Santa knows your child\u2019s name. Start with 3 free calls today. Available on iPhone (iOS 16+).'
+    }
+  };
   var root = document.documentElement;
   var cta = document.getElementById('cta');
+  var desc = document.getElementById('meta-desc');
   var buttons = document.querySelectorAll('[data-set-lang]');
 
   function apply(lang) {
     root.setAttribute('data-lang', lang);
     root.setAttribute('lang', lang);
     if (cta) { cta.setAttribute('href', stores[lang]); }
+    if (copy[lang]) {
+      document.title = copy[lang].title;
+      if (desc) { desc.setAttribute('content', copy[lang].desc); }
+    }
     for (var i = 0; i < buttons.length; i++) {
       buttons[i].setAttribute('aria-pressed', buttons[i].getAttribute('data-set-lang') === lang ? 'true' : 'false');
     }
