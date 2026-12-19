@@ -1,0 +1,1492 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0B132B">
+<title>캐릭콜 (CharCall) · 칭찬은 산타, 훈육은 도깨비가 직접 전화해요</title>
+<meta name="description" id="meta-desc" content="아이 이름을 부르는 영상통화. 산타 할아버지와 왕눈이 도깨비가 양치·정리·잠자리·칭찬을 위해 직접 전화해요. 웹에서 10초 미리 받아보고 App Store에서 무료로 시작하세요.">
+<link rel="canonical" href="https://daitcompany2026-sketch.github.io/qrphoto-releases/charcall/intro/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://daitcompany2026-sketch.github.io/qrphoto-releases/charcall/intro/">
+<meta property="og:site_name" content="CharCall (캐릭콜)">
+<meta property="og:title" id="og-title" content="캐릭콜 (CharCall) · 칭찬은 산타, 훈육은 도깨비가 직접 전화해요">
+<meta property="og:description" id="og-desc" content="아이 이름을 부르는 영상통화. 산타 할아버지와 왕눈이 도깨비가 직접 전화해요. 웹에서 10초 미리 받아보세요.">
+<meta property="og:image" content="https://daitcompany2026-sketch.github.io/qrphoto-releases/charcall/intro/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" id="tw-title" content="캐릭콜 (CharCall) · 칭찬은 산타, 훈육은 도깨비가 직접 전화해요">
+<meta name="twitter:description" id="tw-desc" content="아이 이름을 부르는 영상통화. 웹에서 10초 미리 받아보세요.">
+<meta name="twitter:image" content="https://daitcompany2026-sketch.github.io/qrphoto-releases/charcall/intro/assets/og.jpg">
+<link rel="icon" type="image/webp" href="assets/icon.webp">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" as="image" href="assets/santa.webp">
+<script>
+(function () {
+  var raw = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
+  var lang = raw.indexOf('en') === 0 ? 'en' : 'ko';
+  var d = document.documentElement;
+  d.setAttribute('data-lang', lang);
+  d.setAttribute('lang', lang);
+})();
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html[data-lang="ko"] [data-en]{display:none!important}
+html[data-lang="en"] [data-ko]{display:none!important}
+:root{
+  --bg:#0B132B; --bg2:#16213E;
+  --ink:#EAEEF8; --muted:#AEBAD2; --faint:#8491AE;
+  --orange:#F4A261; --orange-soft:#FFD2A3;
+  --red:#E63946; --red-hi:#F14A5C; --red-lo:#CC2C39;
+  --green:#30D158; --card:rgba(255,255,255,.055); --line:rgba(255,255,255,.1);
+}
+body{
+  margin:0;
+  min-height:100vh;
+  background:
+    radial-gradient(1100px 620px at 50% -12%, #223057 0%, rgba(34,48,87,0) 62%),
+    radial-gradient(700px 460px at 90% 4%, rgba(230,57,70,.16) 0%, rgba(230,57,70,0) 65%),
+    radial-gradient(720px 520px at 6% 42%, rgba(244,162,97,.09) 0%, rgba(244,162,97,0) 65%),
+    linear-gradient(180deg,#0B132B 0%,#0F1834 55%,#16213E 100%);
+  background-attachment:fixed;
+  color:var(--ink);
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI",Roboto,"Noto Sans KR","Noto Sans CJK KR","Noto Sans","Liberation Sans","Helvetica Neue",Arial,"Malgun Gothic","Hiragino Sans","Yu Gothic UI",sans-serif;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+  -webkit-tap-highlight-color:transparent;
+}
+.sky,.snow{position:fixed;inset:0;pointer-events:none}
+.sky{
+  z-index:0;
+  background-image:
+    radial-gradient(1.5px 1.5px at 18% 22%, rgba(255,255,255,.75) 50%, rgba(255,255,255,0) 51%),
+    radial-gradient(1.2px 1.2px at 62% 12%, rgba(255,255,255,.55) 50%, rgba(255,255,255,0) 51%),
+    radial-gradient(1.8px 1.8px at 84% 34%, rgba(244,162,97,.55) 50%, rgba(244,162,97,0) 51%),
+    radial-gradient(1.1px 1.1px at 38% 58%, rgba(255,255,255,.45) 50%, rgba(255,255,255,0) 51%),
+    radial-gradient(1.4px 1.4px at 8% 76%, rgba(255,255,255,.5) 50%, rgba(255,255,255,0) 51%),
+    radial-gradient(1.2px 1.2px at 72% 82%, rgba(255,255,255,.4) 50%, rgba(255,255,255,0) 51%);
+  background-size:340px 340px;
+  opacity:.8;
+}
+.snow{
+  z-index:1;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cg fill='%23ffffff'%3E%3Ccircle cx='22' cy='28' r='1.5' fill-opacity='.55'/%3E%3Ccircle cx='96' cy='12' r='1.1' fill-opacity='.4'/%3E%3Ccircle cx='148' cy='54' r='1.7' fill-opacity='.5'/%3E%3Ccircle cx='58' cy='72' r='1' fill-opacity='.35'/%3E%3Ccircle cx='126' cy='104' r='1.4' fill-opacity='.45'/%3E%3Ccircle cx='34' cy='118' r='1.2' fill-opacity='.4'/%3E%3Ccircle cx='86' cy='146' r='1.6' fill-opacity='.5'/%3E%3Ccircle cx='166' cy='158' r='1.1' fill-opacity='.38'/%3E%3Ccircle cx='10' cy='166' r='1.3' fill-opacity='.42'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:180px 180px;
+  opacity:.5;
+  animation:snowfall-near 48s linear infinite;
+}
+.snow.far{background-size:300px 300px;opacity:.28;animation:snowfall-far 76s linear infinite}
+@keyframes snowfall-near{from{background-position:0 0}to{background-position:0 180px}}
+@keyframes snowfall-far{from{background-position:0 0}to{background-position:0 300px}}
+
+a{color:inherit}
+button{font:inherit;color:inherit}
+img{max-width:100%}
+.wrap{position:relative;z-index:2;width:100%;max-width:1000px;margin:0 auto;padding:0 20px}
+
+/* ---------- top bar ---------- */
+.topbar{
+  position:sticky;top:0;z-index:30;
+  background:rgba(11,19,43,.72);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(255,255,255,.07);
+}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding-top:env(safe-area-inset-top)}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;font-size:15px;letter-spacing:-.01em}
+.brand img{width:28px;height:28px;border-radius:8px;display:block}
+.brand small{font-weight:700;color:var(--orange);font-size:11.5px;letter-spacing:.02em;margin-left:2px}
+.nav-links{display:flex;align-items:center;gap:18px;margin-left:auto;margin-right:8px}
+.nav-links a{font-size:13.5px;font-weight:700;color:#B9C4DC;text-decoration:none;padding:4px 2px}
+.nav-links a:hover{color:#fff}
+.lang{display:inline-flex;gap:2px;padding:2px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);flex:none}
+.lang button{appearance:none;border:0;background:transparent;color:#9AA7C2;font-size:12px;font-weight:800;letter-spacing:.06em;padding:5px 11px;border-radius:999px;cursor:pointer;transition:background .15s,color .15s}
+.lang button[aria-pressed="true"]{background:rgba(244,162,97,.16);color:var(--orange)}
+.lang button:focus-visible,.cta:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+
+/* ---------- hero ---------- */
+.hero{text-align:center;padding-top:34px;padding-bottom:8px}
+.badge{display:inline-block;margin:0;padding:7px 14px;border-radius:999px;border:1px solid rgba(244,162,97,.42);background:rgba(244,162,97,.1);color:var(--orange);font-size:12.5px;font-weight:800;line-height:1.4;letter-spacing:.01em;word-break:normal}
+.appicon{display:block;width:92px;height:92px;margin:20px auto 0;border-radius:24px;box-shadow:0 18px 44px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.1)}
+.appicon img{display:block;width:100%;height:100%;border-radius:24px}
+.appname{margin:11px 0 0;font-size:14.5px;font-weight:800;letter-spacing:.01em;color:#B9C4DC}
+h1{margin:12px 0 0;font-size:clamp(28px,7.4vw,46px);font-weight:800;line-height:1.3;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--orange);background:linear-gradient(180deg,#FFD2A3 0%,#F4A261 70%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero-sub{margin:16px auto 0;max-width:560px;font-size:15.5px;line-height:1.7;color:var(--muted)}
+.cta-row{display:flex;flex-direction:column;align-items:center;gap:10px;margin:26px auto 0;max-width:420px}
+.cta{
+  display:flex;align-items:center;justify-content:center;gap:9px;
+  width:100%;min-height:58px;padding:14px 20px;border:0;border-radius:16px;
+  background:linear-gradient(180deg,var(--red-hi) 0%,var(--red) 52%,var(--red-lo) 100%);
+  box-shadow:0 14px 32px rgba(230,57,70,.36),0 1px 0 rgba(255,255,255,.22) inset,0 0 0 1px rgba(230,57,70,.5);
+  color:#fff;font-size:17px;font-weight:800;line-height:1.3;letter-spacing:-.01em;text-decoration:none;cursor:pointer;
+  transition:transform .15s ease,box-shadow .15s ease;
+}
+.cta:active{transform:translateY(1px)}
+@media(hover:hover){.cta:hover{transform:translateY(-1px);box-shadow:0 18px 38px rgba(230,57,70,.42),0 1px 0 rgba(255,255,255,.22) inset,0 0 0 1px rgba(230,57,70,.5)}}
+.cta svg{flex:none;width:22px;height:22px;fill:#fff}
+.cta.ghost{background:rgba(255,255,255,.06);box-shadow:0 0 0 1px rgba(255,255,255,.16) inset;font-size:15.5px;min-height:50px;color:#F0F4FF}
+.cta.ghost:active{transform:translateY(1px)}
+.play-note{display:inline-flex;align-items:center;gap:7px;margin:12px 0 0;padding:6px 13px;border-radius:999px;background:rgba(255,255,255,.05);border:1px dashed rgba(255,255,255,.16);font-size:12.5px;font-weight:700;color:#9DA9C4;word-break:normal}
+.play-note svg{width:14px;height:14px;fill:#9DA9C4;flex:none}
+.caller-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:26px auto 0;max-width:760px}
+.caller-pill{display:flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.025));border:1px solid var(--line);box-shadow:0 10px 26px rgba(4,8,22,.3);text-align:left}
+.caller-pill img{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:center 16%;flex:none;box-shadow:0 0 0 2px rgba(244,162,97,.55)}
+.caller-pill b{display:block;font-size:13.5px;line-height:1.25;color:#fff;font-weight:800}
+.caller-pill span{display:block;font-size:11.5px;line-height:1.3;color:var(--orange);font-weight:700}
+
+/* ---------- sections ---------- */
+.section{position:relative;z-index:2;padding-top:68px;scroll-margin-top:62px}
+.eyebrow{display:block;margin:0;text-align:center;font-size:13.5px;font-weight:800;letter-spacing:.04em;color:var(--orange)}
+.section h2{margin:8px auto 0;max-width:680px;text-align:center;font-size:clamp(23px,4.6vw,32px);font-weight:800;line-height:1.34;letter-spacing:-.015em;color:#fff}
+.section-lead{margin:12px auto 0;max-width:580px;text-align:center;font-size:14.5px;line-height:1.7;color:var(--muted)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0 0;padding:0;list-style:none;counter-reset:step}
+.steps li{
+  position:relative;padding:22px 20px 20px;border-radius:22px;
+  background:linear-gradient(180deg,rgba(255,255,255,.062) 0%,rgba(255,255,255,.022) 100%);
+  border:1px solid var(--line);box-shadow:0 16px 40px rgba(4,8,22,.32);
+  counter-increment:step;
+}
+.steps li::before{
+  content:counter(step);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;
+  background:linear-gradient(180deg,#FFD2A3,#F4A261);color:#2A1708;font-size:16px;font-weight:900;line-height:1;
+}
+.steps .step-emoji{position:absolute;right:18px;top:20px;font-size:26px;line-height:1}
+.steps h3{margin:14px 0 0;font-size:17.5px;font-weight:800;line-height:1.35;color:#fff}
+.steps p{margin:8px 0 0;font-size:14px;line-height:1.65;color:var(--muted)}
+
+/* ---------- demo ---------- */
+.demo-card{
+  position:relative;margin:26px 0 0;padding:22px;border-radius:28px;
+  background:linear-gradient(180deg,rgba(255,255,255,.065) 0%,rgba(255,255,255,.022) 100%);
+  border:1px solid rgba(244,162,97,.28);
+  box-shadow:0 28px 70px rgba(4,8,22,.5),0 0 0 1px rgba(255,255,255,.03) inset;
+}
+.demo-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:26px;align-items:start}
+.demo-controls{min-width:0}
+.demo-step{margin:0 0 18px}
+.demo-step:last-of-type{margin-bottom:0}
+.field-label{display:flex;align-items:center;gap:7px;margin:0 0 9px;font-size:13px;font-weight:800;letter-spacing:.02em;color:var(--orange)}
+.field-label i{font-style:normal;display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:rgba(244,162,97,.18);font-size:11.5px;font-weight:900}
+.name-input{
+  width:100%;padding:14px 16px;border-radius:15px;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.17);
+  color:#fff;font-size:19px;font-weight:800;letter-spacing:.01em;
+  transition:border-color .15s,background .15s;
+}
+.name-input::placeholder{color:#7C88A4;font-weight:600}
+.name-input:focus{border-color:var(--orange);background:rgba(244,162,97,.07)}
+.name-hint{margin:7px 0 0;font-size:12px;color:var(--faint)}
+.char-picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.char-pick{
+  display:flex;align-items:center;gap:11px;width:100%;padding:10px 12px;border-radius:16px;cursor:pointer;text-align:left;
+  background:rgba(255,255,255,.045);border:1.5px solid rgba(255,255,255,.13);
+  transition:border-color .15s,background .15s,transform .15s;
+}
+.char-pick:active{transform:scale(.98)}
+.char-pick img{width:50px;height:50px;border-radius:50%;object-fit:cover;object-position:center 16%;flex:none;box-shadow:0 0 0 2px rgba(255,255,255,.12)}
+.char-pick b{display:block;font-size:15px;font-weight:800;line-height:1.3;color:#fff}
+.char-pick small{display:block;font-size:11.5px;font-weight:700;line-height:1.35;color:var(--faint)}
+.char-pick[aria-pressed="true"]{border-color:var(--orange);background:rgba(244,162,97,.13);box-shadow:0 0 0 3px rgba(244,162,97,.14)}
+.char-pick[aria-pressed="true"] small{color:var(--orange)}
+.char-pick[aria-pressed="true"] img{box-shadow:0 0 0 2px var(--orange)}
+.sit-chips{display:flex;flex-wrap:wrap;gap:8px}
+.sit-chip{
+  display:inline-flex;align-items:center;gap:5px;padding:8px 13px;border-radius:999px;cursor:pointer;
+  background:rgba(255,255,255,.05);border:1.5px solid rgba(255,255,255,.13);
+  font-size:13.5px;font-weight:700;color:#CBD4E7;line-height:1.3;white-space:nowrap;
+  transition:border-color .15s,background .15s,color .15s;
+}
+.sit-chip:active{transform:scale(.97)}
+.sit-chip[aria-pressed="true"]{border-color:var(--orange);background:rgba(244,162,97,.15);color:var(--orange-soft)}
+.sit-chip[disabled]{opacity:.32;cursor:not-allowed;text-decoration:line-through}
+.sit-note{margin:8px 0 0;font-size:12px;color:var(--faint);min-height:19px}
+.call-btn{margin-top:20px}
+.call-mini-note{margin:9px 0 0;text-align:center;font-size:12px;line-height:1.55;color:var(--faint)}
+
+/* phone */
+.phone-col{display:flex;flex-direction:column;align-items:center;gap:12px;min-width:0}
+.phone{
+  position:relative;width:min(292px,82vw);aspect-ratio:9 / 19;padding:9px;border-radius:46px;flex:none;
+  background:linear-gradient(160deg,#3a4670 0%,#141b34 42%,#070b18 100%);
+  box-shadow:0 34px 70px rgba(0,0,0,.62),0 0 0 1px rgba(255,255,255,.09),inset 0 0 0 1px rgba(255,255,255,.05);
+  transition:transform .25s ease;
+}
+.phone.is-ringing{animation:frame-glow .9s ease-in-out infinite alternate}
+@keyframes frame-glow{
+  from{box-shadow:0 0 0 1px rgba(244,162,97,.1),0 34px 70px rgba(0,0,0,.62)}
+  to{box-shadow:0 0 0 2.5px rgba(244,162,97,.6),0 34px 80px rgba(0,0,0,.62),0 0 48px rgba(244,162,97,.3)}
+}
+.phone-screen{position:relative;width:100%;height:100%;border-radius:38px;overflow:hidden;background:#050813}
+.island{position:absolute;z-index:40;top:12px;left:50%;transform:translateX(-50%);width:78px;height:21px;border-radius:14px;background:#000}
+.screen{position:absolute;inset:0;display:none;flex-direction:column;overflow:hidden;text-align:left}
+.screen.is-on{display:flex}
+.call-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 24%;z-index:0}
+.call-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(5,8,19,.62) 0%,rgba(5,8,19,.1) 30%,rgba(5,8,19,.14) 52%,rgba(5,8,19,.9) 100%)}
+.fg{position:relative;z-index:2;display:flex;flex-direction:column;height:100%;width:100%}
+
+/* idle */
+.screen-idle{align-items:center;justify-content:center;text-align:center;padding:40px 22px 30px;gap:10px;background:radial-gradient(120% 80% at 50% 0%,#1d2a4d 0%,#0a1024 62%,#050813 100%)}
+.idle-avatar{width:82px;height:82px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 2px rgba(244,162,97,.7),0 10px 24px rgba(0,0,0,.5)}
+.idle-avatar img{width:100%;height:100%;object-fit:cover;object-position:center 16%;display:block}
+.idle-title{margin:6px 0 0;font-size:16.5px;font-weight:800;color:#fff;line-height:1.35}
+.idle-line{margin:0;font-size:11.5px;font-weight:700;color:var(--orange);letter-spacing:.01em;line-height:1.4}
+.idle-desc{margin:8px 0 0;font-size:12.5px;line-height:1.6;color:#A8B4CE;max-width:210px}
+.idle-ring{display:inline-flex;align-items:center;gap:6px;margin-top:8px;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);font-size:11px;font-weight:700;color:#C9D3E8;letter-spacing:.02em}
+
+/* ringing */
+.screen-ringing .call-bg{filter:blur(8px) brightness(.55) saturate(1.05);transform:scale(1.14);object-position:center 22%}
+.screen-ringing.is-on .call-bg{animation:buzz-bg .3s linear infinite}
+@keyframes buzz-bg{
+  0%,100%{transform:scale(1.14) translate(0,0)}
+  25%{transform:scale(1.14) translate(-4px,1px)}
+  50%{transform:scale(1.14) translate(3px,-2px)}
+  75%{transform:scale(1.14) translate(-3px,-1px)}
+}
+.screen-ringing.is-on .ring-body{animation:buzz-body .46s ease-in-out infinite}
+@keyframes buzz-body{
+  0%,100%{transform:translate(0,0) rotate(0)}
+  20%{transform:translate(-1.5px,0) rotate(-.4deg)}
+  40%{transform:translate(1.5px,0) rotate(.4deg)}
+  60%{transform:translate(-1.5px,0) rotate(-.4deg)}
+  80%{transform:translate(1.5px,0) rotate(.4deg)}
+}
+.screen-ringing .call-shade{background:linear-gradient(180deg,rgba(5,8,19,.5) 0%,rgba(5,8,19,.25) 40%,rgba(5,8,19,.92) 100%)}
+.ring-head{display:flex;align-items:center;justify-content:center;gap:7px;padding:46px 16px 0;font-size:11.5px;font-weight:800;letter-spacing:.09em;color:#D6DEF1;text-transform:uppercase}
+.ring-head i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(48,209,88,.6);animation:dot-pulse 1.1s ease-out infinite}
+@keyframes dot-pulse{0%{box-shadow:0 0 0 0 rgba(48,209,88,.6)}100%{box-shadow:0 0 0 9px rgba(48,209,88,0)}}
+.ring-body{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:0 20px}
+.ring-avatar{width:86px;height:86px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 2.5px rgba(255,255,255,.75),0 14px 30px rgba(0,0,0,.55);margin-bottom:4px}
+.ring-avatar img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 16%}
+.ring-name{margin:0;font-size:23px;font-weight:800;line-height:1.3;color:#fff;letter-spacing:-.01em;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.ring-sub{margin:0;font-size:12.5px;font-weight:700;color:#C7D1E6;letter-spacing:.01em}
+.ring-actions{display:flex;justify-content:space-around;align-items:flex-end;padding:0 24px 34px}
+.ra{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12px;font-weight:700;color:#E3E9F6}
+.ra button{width:62px;height:62px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;color:#fff;transition:transform .12s ease}
+.ra button:active{transform:scale(.93)}
+.ra button svg{width:28px;height:28px}
+.ra-decline button{background:linear-gradient(180deg,#FF6B60,#FF3B30);box-shadow:0 10px 22px rgba(255,59,48,.4)}
+.ra-decline button svg{transform:rotate(135deg)}
+.ra-accept button{background:linear-gradient(180deg,#4BE06F,#30D158);box-shadow:0 10px 22px rgba(48,209,88,.4);animation:accept-pulse 1.25s ease-out infinite}
+@keyframes accept-pulse{
+  0%{box-shadow:0 0 0 0 rgba(48,209,88,.6),0 10px 22px rgba(48,209,88,.4)}
+  100%{box-shadow:0 0 0 16px rgba(48,209,88,0),0 10px 22px rgba(48,209,88,.4)}
+}
+
+/* call */
+.screen-call .call-bg{object-position:center 20%}
+.screen-call .call-shade{background:linear-gradient(180deg,rgba(5,8,19,.7) 0%,rgba(5,8,19,.05) 26%,rgba(5,8,19,.05) 46%,rgba(5,8,19,.86) 100%)}
+.call-top{display:flex;justify-content:space-between;align-items:flex-start;padding:38px 16px 0}
+.call-who b{display:block;font-size:15.5px;font-weight:800;color:#fff;line-height:1.25;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.call-who span{display:block;margin-top:3px;font-size:11.5px;font-weight:700;color:#C7D1E6;font-variant-numeric:tabular-nums;letter-spacing:.03em}
+.hd{display:inline-flex;align-items:center;padding:3px 7px;border-radius:6px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.22);font-size:10px;font-weight:800;letter-spacing:.06em;color:#fff}
+.call-pip{
+  position:absolute;right:13px;top:80px;width:72px;height:98px;border-radius:14px;overflow:hidden;
+  background:linear-gradient(155deg,#41538a 0%,#1c2750 100%);
+  box-shadow:0 8px 20px rgba(0,0,0,.5),0 0 0 1.5px rgba(255,255,255,.28);
+  display:flex;align-items:center;justify-content:center;z-index:3;
+}
+.pip-letter{font-size:32px;font-weight:900;color:#fff;line-height:1;text-shadow:0 2px 8px rgba(0,0,0,.35)}
+.pip-label{position:absolute;left:0;right:0;bottom:0;padding:3px 0 4px;text-align:center;font-size:9.5px;font-weight:800;letter-spacing:.02em;color:#E6ECFA;background:rgba(5,8,19,.55)}
+.call-bottom{margin-top:auto;padding:0 12px 14px;display:flex;flex-direction:column;gap:8px}
+.subtitle{
+  padding:11px 14px 12px;border-radius:16px;
+  background:rgba(5,8,19,.68);border:1px solid rgba(255,255,255,.1);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  box-shadow:0 10px 26px rgba(0,0,0,.35);
+}
+.sub-who{display:block;font-size:10.5px;font-weight:800;letter-spacing:.03em;color:var(--orange);margin-bottom:3px}
+.sub-text{margin:0;font-size:16px;font-weight:800;line-height:1.48;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.55);min-height:1.48em}
+.sub-text.show{animation:sub-in .26s ease both}
+@keyframes sub-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sub-row{display:flex;align-items:center;justify-content:space-between;margin-top:7px}
+.sub-dots{display:flex;gap:4px}
+.sub-dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.24);transition:background .2s,width .2s;display:block}
+.sub-dots i.on{background:var(--orange);width:16px;border-radius:3px}
+.skip-line{appearance:none;border:0;background:transparent;color:#C9D3E8;font-size:11.5px;font-weight:800;cursor:pointer;padding:4px 6px;border-radius:8px;letter-spacing:.01em}
+.skip-line:hover{color:#fff}
+.call-ctrl{display:flex;justify-content:center;align-items:center;gap:16px;padding:2px 0 22px}
+.ctl{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.13);display:grid;place-items:center;color:#fff}
+.ctl svg{width:20px;height:20px}
+.ctl.deco{pointer-events:none;opacity:.92}
+.ctl.end{width:56px;height:56px;border:0;background:linear-gradient(180deg,#FF5B50,#E63946);box-shadow:0 10px 22px rgba(230,57,70,.45);cursor:pointer}
+.ctl.end:active{transform:scale(.94)}
+.ctl.end svg{width:24px;height:24px;transform:rotate(135deg)}
+
+/* ended */
+.screen-ended{align-items:center;justify-content:center;text-align:center;padding:44px 24px 30px;gap:8px;background:radial-gradient(120% 90% at 50% 0%,#243462 0%,#0d1532 55%,#050813 100%)}
+.ended-check{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:rgba(48,209,88,.16);border:2px solid rgba(48,209,88,.6);font-size:28px;line-height:1;margin-bottom:4px}
+.ended-title{margin:0;font-size:20px;font-weight:800;color:#fff;line-height:1.3}
+.ended-meta{margin:0;font-size:12px;font-weight:700;color:var(--orange);letter-spacing:.01em}
+.ended-msg{margin:6px 0 0;font-size:13px;line-height:1.65;color:#B8C3DA;max-width:220px}
+.ended-replay{margin-top:14px;display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07);color:#fff;font-size:12.5px;font-weight:800;cursor:pointer}
+.ended-replay:active{transform:scale(.97)}
+
+/* missed */
+.screen-missed{align-items:center;justify-content:center;text-align:center;padding:44px 24px 30px;gap:8px;background:radial-gradient(120% 90% at 50% 0%,#2c2440 0%,#0d1532 55%,#050813 100%)}
+.missed-ico{font-size:38px;line-height:1}
+.missed-title{margin:4px 0 0;font-size:19px;font-weight:800;color:#fff}
+.missed-msg{margin:0;font-size:12.5px;color:#AEBAD2}
+
+.phone-note{margin:0;max-width:300px;text-align:center;font-size:11.5px;line-height:1.6;color:var(--faint)}
+
+.end-cta-wrap{display:none;flex-direction:column;align-items:stretch;gap:8px;width:min(330px,88vw);margin-top:4px}
+.end-cta-wrap.is-on{display:flex;animation:cta-pop .35s ease both}
+@keyframes cta-pop{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}
+.end-cta{
+  position:relative;min-height:60px;padding:14px 16px;font-size:15.5px;text-align:center;
+  background:linear-gradient(180deg,#F14A5C 0%,#E63946 52%,#CC2C39 100%);
+  box-shadow:0 0 0 2.5px rgba(244,162,97,.9),0 0 34px rgba(244,162,97,.4),0 16px 36px rgba(230,57,70,.4);
+  animation:cta-glow 2.4s ease-in-out infinite alternate;
+}
+@keyframes cta-glow{
+  from{box-shadow:0 0 0 2.5px rgba(244,162,97,.75),0 0 20px rgba(244,162,97,.28),0 16px 36px rgba(230,57,70,.38)}
+  to{box-shadow:0 0 0 3px rgba(255,210,163,1),0 0 44px rgba(244,162,97,.6),0 18px 40px rgba(230,57,70,.48)}
+}
+.end-cta-text{display:inline-block;line-height:1.3}
+.end-cta-sub{margin:0;text-align:center;font-size:12px;line-height:1.55;color:#C4CEE3}
+
+/* ---------- inside ---------- */
+.char-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:26px 0 0}
+.char-card{margin:0;border-radius:20px;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.065),rgba(255,255,255,.022));border:1px solid var(--line);box-shadow:0 16px 40px rgba(4,8,22,.32)}
+.char-card .thumb{position:relative;display:block;width:100%;aspect-ratio:3 / 4;overflow:hidden;background:#0e1630}
+.char-card .thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 20%;transition:transform .35s ease}
+.char-card:hover .thumb img{transform:scale(1.04)}
+.char-card .role{position:absolute;left:10px;top:10px;padding:4px 9px;border-radius:999px;font-size:10.5px;font-weight:800;letter-spacing:.02em;line-height:1.3;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.role.praise{background:rgba(48,209,88,.22);border:1px solid rgba(48,209,88,.55);color:#B9F5C8}
+.role.discipline{background:rgba(230,57,70,.24);border:1px solid rgba(230,57,70,.55);color:#FFC7CB}
+.char-card figcaption{padding:12px 13px 14px}
+.char-card b{display:block;font-size:15.5px;font-weight:800;color:#fff;line-height:1.3}
+.char-card small{display:block;margin-top:4px;font-size:12px;line-height:1.55;color:var(--muted)}
+.more-chars{margin:14px 0 0;text-align:center;font-size:12.5px;color:var(--faint)}
+.subhead{margin:34px 0 0;text-align:center;font-size:18px;font-weight:800;color:#fff;letter-spacing:-.01em}
+.sit-list{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:16px 0 0;padding:0;list-style:none}
+.sit-list li{padding:9px 15px;border-radius:999px;background:rgba(255,255,255,.055);border:1px solid var(--line);font-size:13.5px;font-weight:700;color:#D5DDEC}
+.sit-list-sub{margin:10px 0 0;text-align:center;font-size:12.5px;line-height:1.6;color:var(--faint)}
+.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0 0}
+.feature{display:flex;gap:13px;padding:17px 17px 16px;border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,.058),rgba(255,255,255,.02));border:1px solid var(--line)}
+.feature .fi{flex:none;font-size:22px;line-height:1.3}
+.feature b{display:block;font-size:15.5px;font-weight:800;color:#fff;line-height:1.35}
+.feature p{margin:5px 0 0;font-size:13.5px;line-height:1.65;color:var(--muted)}
+
+/* ---------- not included ---------- */
+.notin-box{margin:26px 0 0;padding:6px 20px;border-radius:24px;background:linear-gradient(180deg,rgba(255,255,255,.058),rgba(255,255,255,.02));border:1px solid var(--line);box-shadow:0 16px 40px rgba(4,8,22,.32)}
+.notin-box ul{list-style:none;margin:0;padding:0}
+.notin-box li{display:flex;gap:13px;padding:17px 0}
+.notin-box li + li{border-top:1px solid rgba(255,255,255,.075)}
+.notin-box .x{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:10px;background:rgba(230,57,70,.16);border:1px solid rgba(230,57,70,.45);color:#FF8D95;font-size:15px;font-weight:900;line-height:1}
+.notin-box b{display:block;font-size:15.5px;font-weight:800;color:#fff;line-height:1.4}
+.notin-box p{margin:4px 0 0;font-size:13.5px;line-height:1.65;color:var(--muted)}
+
+/* ---------- faq ---------- */
+.faq{margin:24px auto 0;max-width:760px;display:flex;flex-direction:column;gap:10px}
+.faq details{border-radius:18px;background:linear-gradient(180deg,rgba(255,255,255,.058),rgba(255,255,255,.022));border:1px solid var(--line);overflow:hidden;transition:border-color .2s}
+.faq details[open]{border-color:rgba(244,162,97,.42)}
+.faq summary{position:relative;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 18px;cursor:pointer;list-style:none;font-size:15px;font-weight:800;line-height:1.45;color:#F2F5FC}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:rgba(244,162,97,.14);color:var(--orange);font-size:17px;font-weight:800;line-height:1;transition:transform .2s}
+.faq details[open] summary::after{content:"−";transform:rotate(180deg)}
+.faq .a{margin:0;padding:0 18px 17px;font-size:14px;line-height:1.75;color:var(--muted)}
+.faq .a b{color:#E4E9F5;font-weight:700}
+
+/* ---------- final cta / footer ---------- */
+.final-cta{position:relative;z-index:2;margin:76px 0 0;text-align:center;padding:36px 22px 34px;border-radius:28px;background:
+  radial-gradient(520px 240px at 50% 0%, rgba(244,162,97,.16) 0%, rgba(244,162,97,0) 70%),
+  linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.022));
+  border:1px solid rgba(244,162,97,.3);box-shadow:0 24px 60px rgba(4,8,22,.45)}
+.final-cta .appicon{margin-top:0;width:78px;height:78px;border-radius:20px}
+.final-cta .appicon img{border-radius:20px}
+.final-cta h2{margin:16px auto 0;max-width:560px;font-size:clamp(22px,4.5vw,31px);font-weight:800;line-height:1.34;letter-spacing:-.015em;color:#fff}
+.final-cta p{margin:10px auto 0;max-width:470px;font-size:14px;line-height:1.7;color:var(--muted)}
+.final-cta .cta-row{margin-top:22px}
+footer{position:relative;z-index:2;padding:34px 20px calc(40px + env(safe-area-inset-bottom));text-align:center;font-size:12.5px;line-height:1.95;color:#78849F;word-break:normal}
+footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
+
+/* ---------- responsive ---------- */
+@media(max-width:860px){
+  .nav-links{display:none}
+  .steps{grid-template-columns:1fr;gap:12px}
+  .steps li{display:grid;grid-template-columns:auto 1fr;column-gap:14px;padding:18px 18px 16px}
+  .steps li::before{grid-row:1 / span 2;width:34px;height:34px}
+  .steps .step-emoji{position:static;grid-column:2;justify-self:end;grid-row:1;font-size:22px;align-self:center}
+  .steps h3{grid-column:2;margin:0}
+  .steps p{grid-column:2;margin-top:4px}
+  .demo-grid{grid-template-columns:1fr;gap:20px}
+  .demo-card{padding:16px;border-radius:24px}
+  .char-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .feature-grid{grid-template-columns:1fr;gap:10px}
+  .phone{width:min(292px,80vw)}
+}
+@media(max-width:380px){
+  .wrap{padding:0 16px}
+  h1{font-size:27px}
+  .cta{font-size:15.5px;min-height:56px;padding:12px 14px}
+  .demo-card{padding:14px}
+  .char-pick{padding:9px 10px;gap:9px}
+  .char-pick img{width:44px;height:44px}
+  .char-pick b{font-size:14px}
+  .faq summary{font-size:14px;padding:14px 15px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .snow,.phone.is-ringing,.ra-accept button,.end-cta,.ring-head i,.screen-ringing.is-on .call-bg,.screen-ringing.is-on .ring-body{animation:none}
+  .sub-text.show,.end-cta-wrap.is-on{animation:none}
+  .char-card .thumb img{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"></div>
+<div class="snow" aria-hidden="true"></div>
+<div class="snow far" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="CharCall">
+      <img src="assets/icon.webp" width="28" height="28" alt="">
+      <span>캐릭콜 <small>CharCall</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#how"><span data-ko>사용법</span><span data-en>How it works</span></a>
+      <a href="#demo"><span data-ko>10초 체험</span><span data-en>10-second demo</span></a>
+      <a href="#inside"><span data-ko>캐릭터</span><span data-en>Characters</span></a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / 언어">
+      <button type="button" data-set-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- ================= HERO ================= -->
+  <section class="hero wrap" aria-labelledby="hero-h1">
+    <p class="badge">
+      <span data-ko>🎄 크리스마스 시즌 · 무료로 먼저 체험해 보세요</span>
+      <span data-en>🎄 Christmas season · Try your first call free</span>
+    </p>
+    <picture class="appicon">
+      <source srcset="assets/icon.webp" type="image/webp">
+      <img src="assets/icon.webp" width="92" height="92" alt="캐릭콜 앱 아이콘 / CharCall app icon">
+    </picture>
+    <p class="appname">캐릭콜 (CharCall)</p>
+    <h1 id="hero-h1">
+      <span data-ko>칭찬은 <em>산타</em>,<br>훈육은 <em>도깨비</em>가<br>직접 전화해요</span>
+      <span data-en>Santa praises.<br>The <em>Dokkaebi</em> disciplines.<br>Both call by name.</span>
+    </h1>
+    <p class="hero-sub">
+      <span data-ko>아이 이름을 부르는 영상통화. 산타 할아버지와 왕눈이 도깨비가 아이에게 직접 전화해요. 양치부터 잠자리까지, 한 통이면 충분해요.</span>
+      <span data-en>Video calls that say your child’s name. Santa Claus and the Big-Eye Dokkaebi ring your child directly — from brushing teeth to bedtime, one call is all it takes.</span>
+    </p>
+
+    <div class="cta-row">
+      <a class="cta" id="heroCta" href="https://apps.apple.com/kr/app/id6839627598" rel="noopener">
+        <svg viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5c0 26.2 4.8 53.3 14.4 81.2 12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+        <span data-ko>App Store에서 무료 다운로드</span>
+        <span data-en>Download free on the App Store</span>
+      </a>
+      <a class="cta ghost" href="#demo">
+        <span aria-hidden="true">📞</span>
+        <span data-ko>웹에서 10초 미리 받아보기</span>
+        <span data-en>Try a 10-second demo call</span>
+      </a>
+    </div>
+    <p class="play-note">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.6 2.2 14.3 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1zm11.8 10.9 2.7 2.5-10.9 6.2 8.2-8.7zm3.9-2.3c.7.4 1.1 1 1.1 1.7s-.4 1.3-1.1 1.7l-2 1.1-2.4-2.2 2.4-2.2 2 1.1-1.9-1.1zM7.2 2.3l10.9 6.2-2.7 2.5-8.2-8.7z"/></svg>
+      <span data-ko>Google Play · 출시 준비 중</span>
+      <span data-en>Google Play · Coming soon</span>
+    </p>
+
+    <div class="caller-row">
+      <div class="caller-pill">
+        <img src="assets/santa.webp" width="40" height="40" alt="">
+        <div>
+          <b><span data-ko>🎅 산타 할아버지</span><span data-en>🎅 Santa Claus</span></b>
+          <span data-ko>칭찬 전화</span><span data-en>Praise calls</span>
+        </div>
+      </div>
+      <div class="caller-pill">
+        <img src="assets/dokkaebi.webp" width="40" height="40" alt="">
+        <div>
+          <b><span data-ko>👹 왕눈이 도깨비</span><span data-en>👹 Big-Eye Dokkaebi</span></b>
+          <span data-ko>훈육 전화</span><span data-en>Discipline calls</span>
+        </div>
+      </div>
+      <div class="caller-pill">
+        <img src="assets/rudolph.webp" width="40" height="40" alt="" loading="lazy">
+        <div>
+          <b><span data-ko>🦌 루돌프</span><span data-en>🦌 Rudolph</span></b>
+          <span data-ko>응원 전화</span><span data-en>Cheering calls</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HOW (3 steps) ================= -->
+  <section class="section wrap" id="how" aria-labelledby="how-h2">
+    <p class="eyebrow"><span data-ko>이렇게 해요</span><span data-en>HOW IT WORKS</span></p>
+    <h2 id="how-h2"><span data-ko>전화 한 통이면 충분해요</span><span data-en>One phone call is all it takes</span></h2>
+    <ol class="steps">
+      <li>
+        <span class="step-emoji" aria-hidden="true">📝</span>
+        <h3><span data-ko>아이 이름·상황 고르기</span><span data-en>Enter a name, pick a moment</span></h3>
+        <p><span data-ko>아이 이름을 넣고, 오늘의 상황(양치·정리·잠자리·칭찬)과 캐릭터를 골라요.</span><span data-en>Type your child’s name, then choose a character and today’s situation — brushing, tidying, bedtime or praise.</span></p>
+      </li>
+      <li>
+        <span class="step-emoji" aria-hidden="true">📲</span>
+        <h3><span data-ko>지금 바로 또는 예약 전화</span><span data-en>Ring now, or schedule it</span></h3>
+        <p><span data-ko>버튼 한 번이면 전화가 울리고, 30초·1분·3분·5분 뒤에 울리게 예약할 수도 있어요.</span><span data-en>Tap once and the phone rings. Or schedule it for 30 seconds, 1, 3 or 5 minutes later.</span></p>
+      </li>
+      <li>
+        <span class="step-emoji" aria-hidden="true">👀</span>
+        <h3><span data-ko>녹화·저장 없이 아이 반응 확인</span><span data-en>Watch their reaction, nothing stored</span></h3>
+        <p><span data-ko>전면 카메라 작은 창으로 아이 반응을 보며 통화해요. 서버에 녹화·저장하지 않아요.</span><span data-en>See their reaction in the little front-camera window while the call plays. Nothing is recorded or stored on a server.</span></p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ================= DEMO ================= -->
+  <section class="section wrap" id="demo" aria-labelledby="demo-h2">
+    <p class="eyebrow"><span data-ko>✨ 웹 10초 미리 받아보기</span><span data-en>✨ 10-SECOND WEB DEMO</span></p>
+    <h2 id="demo-h2"><span data-ko>내 아이 이름으로 전화를 받아보세요</span><span data-en>Get a call made for your child</span></h2>
+    <p class="section-lead"><span data-ko>이름을 넣고 캐릭터와 상황을 고른 뒤 버튼을 누르면, 실제 앱처럼 전화가 울려요. 받아서 자막과 목소리를 미리 들어보세요.</span><span data-en>Enter a name, choose a character and a situation, then tap the button. The phone rings just like the app — answer to preview the subtitles and voice.</span></p>
+
+    <div class="demo-card">
+      <div class="demo-grid">
+        <!-- controls -->
+        <div class="demo-controls">
+          <div class="demo-step">
+            <label class="field-label" for="nameInput"><i>1</i><span data-ko>아이 이름</span><span data-en>Child’s name</span></label>
+            <input class="name-input" id="nameInput" type="text" maxlength="12" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="예: 주영" value="주영" aria-describedby="nameHint">
+            <p class="name-hint" id="nameHint"><span data-ko>이름은 화면 자막에만 쓰여요. 저장되지 않아요.</span><span data-en>Only used in the on-screen subtitles. Never saved.</span></p>
+          </div>
+
+          <div class="demo-step">
+            <p class="field-label"><i>2</i><span data-ko>캐릭터</span><span data-en>Character</span></p>
+            <div class="char-picks" role="group" aria-label="Character / 캐릭터">
+              <button type="button" class="char-pick" data-char="santa" aria-pressed="true">
+                <img src="assets/santa.webp" width="50" height="50" alt="" loading="lazy">
+                <span>
+                  <b><span data-ko>🎅 산타</span><span data-en>🎅 Santa</span></b>
+                  <small data-ko>칭찬 담당</small><small data-en>Praise &amp; presents</small>
+                </span>
+              </button>
+              <button type="button" class="char-pick" data-char="dokkaebi" aria-pressed="false">
+                <img src="assets/dokkaebi.webp" width="50" height="50" alt="" loading="lazy">
+                <span>
+                  <b><span data-ko>👹 도깨비</span><span data-en>👹 Dokkaebi</span></b>
+                  <small data-ko>훈육 담당</small><small data-en>Discipline</small>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <div class="demo-step">
+            <p class="field-label"><i>3</i><span data-ko>상황</span><span data-en>Situation</span></p>
+            <div class="sit-chips" id="sitChips" role="group" aria-label="Situation / 상황"></div>
+            <p class="sit-note" id="sitNote" aria-live="polite"></p>
+          </div>
+
+          <button type="button" class="cta call-btn" id="startCallBtn">
+            <span aria-hidden="true">📞</span>
+            <span data-ko>전화 미리 받아보기</span>
+            <span data-en>Get the demo call</span>
+          </button>
+          <p class="call-mini-note"><span data-ko>이 체험은 페이지 안에서만 돌아가요. 실제 전화는 걸리지 않아요.</span><span data-en>This demo runs inside the page only. No real phone call is placed.</span></p>
+        </div>
+
+        <!-- phone -->
+        <div class="phone-col">
+          <div class="phone" id="phone" data-phase="idle">
+            <div class="island" aria-hidden="true"></div>
+            <div class="phone-screen">
+
+              <!-- idle -->
+              <div class="screen screen-idle is-on" data-screen="idle">
+                <div class="idle-avatar"><img id="idleAvatar" src="assets/santa.webp" width="82" height="82" alt="" loading="lazy"></div>
+                <p class="idle-title" id="idleCaller">산타 할아버지</p>
+                <p class="idle-line" id="idleLine">주영 · 👏 칭찬</p>
+                <p class="idle-desc" data-ko>이름·캐릭터·상황을 고르고 전화를 받아보세요.</p>
+                <p class="idle-desc" data-en>Pick a name, character and situation, then take the call.</p>
+                <span class="idle-ring"><span aria-hidden="true">📲</span><span data-ko>전화가 울릴 준비 완료</span><span data-en>Ready to ring</span></span>
+              </div>
+
+              <!-- ringing -->
+              <div class="screen screen-ringing" data-screen="ringing">
+                <img class="call-bg" id="ringBg" src="assets/santa.webp" alt="">
+                <div class="call-shade"></div>
+                <div class="fg">
+                  <div class="ring-head"><i aria-hidden="true"></i><span data-ko>영상통화 수신</span><span data-en>Incoming video call</span></div>
+                  <div class="ring-body">
+                    <div class="ring-avatar"><img id="ringAvatar" src="assets/santa.webp" alt=""></div>
+                    <p class="ring-name" id="ringName">산타 할아버지</p>
+                    <p class="ring-sub">CharCall · <span data-ko>영상통화</span><span data-en>Video call</span></p>
+                  </div>
+                  <div class="ring-actions">
+                    <div class="ra ra-decline">
+                      <button type="button" id="declineBtn" aria-label="거절 / Decline">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                      </button>
+                      <span data-ko>거절</span><span data-en>Decline</span>
+                    </div>
+                    <div class="ra ra-accept">
+                      <button type="button" id="acceptBtn" aria-label="받기 / Accept">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                      </button>
+                      <span data-ko>받기</span><span data-en>Accept</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- in call -->
+              <div class="screen screen-call" data-screen="call">
+                <img class="call-bg" id="callBg" src="assets/santa.webp" alt="">
+                <div class="call-shade"></div>
+                <div class="fg">
+                  <div class="call-top">
+                    <div class="call-who">
+                      <b id="callName">산타 할아버지</b>
+                      <span id="callTimer">00:00</span>
+                    </div>
+                    <span class="hd" aria-hidden="true">HD</span>
+                  </div>
+                  <div class="call-pip" aria-hidden="true">
+                    <span class="pip-letter" id="pipLetter">주</span>
+                    <span class="pip-label" data-ko>내 화면</span><span class="pip-label" data-en>My view</span>
+                  </div>
+                  <div class="call-bottom">
+                    <div class="subtitle">
+                      <span class="sub-who" id="subWho">🎅 산타 할아버지</span>
+                      <p class="sub-text" id="subText" aria-live="polite"></p>
+                      <div class="sub-row">
+                        <div class="sub-dots" id="subDots" aria-hidden="true"></div>
+                        <button type="button" class="skip-line" id="skipLine"><span data-ko>다음 대사 ▸</span><span data-en>Next line ▸</span></button>
+                      </div>
+                    </div>
+                    <div class="call-ctrl">
+                      <span class="ctl deco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v4M8 21h8"/></svg></span>
+                      <button type="button" class="ctl end" id="endBtn" aria-label="통화 종료 / End call">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                      </button>
+                      <span class="ctl deco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ended -->
+              <div class="screen screen-ended" data-screen="ended">
+                <div class="ended-check" aria-hidden="true">✓</div>
+                <p class="ended-title" data-ko>통화 종료</p>
+                <p class="ended-title" data-en>Call ended</p>
+                <p class="ended-meta" id="endedMeta">산타 할아버지 · 👏 칭찬 · 0:12</p>
+                <p class="ended-msg" data-ko>어땠어요? 앱에서는 진짜로 아이 이름을 부르는 전화가 걸려요.</p>
+                <p class="ended-msg" data-en>How was that? In the app, the call really rings and says your child’s name.</p>
+                <button type="button" class="ended-replay" id="replayBtn2"><span aria-hidden="true">🔁</span><span data-ko>다시 받아보기</span><span data-en>Play it again</span></button>
+              </div>
+
+              <!-- missed -->
+              <div class="screen screen-missed" data-screen="missed">
+                <span class="missed-ico" aria-hidden="true">📵</span>
+                <p class="missed-title" data-ko>부재중 영상통화</p>
+                <p class="missed-title" data-en>Missed video call</p>
+                <p class="missed-msg" data-ko>벨이 30초 울렸어요.</p>
+                <p class="missed-msg" data-en>The phone rang for 30 seconds.</p>
+                <button type="button" class="ended-replay" id="ringAgainBtn"><span aria-hidden="true">🔁</span><span data-ko>다시 울리기</span><span data-en>Ring again</span></button>
+              </div>
+
+            </div>
+          </div>
+
+          <p class="phone-note"><span data-ko>🔊 실제 캐릭터 목소리 맛보기가 재생돼요. 이름이 불리는 실제 통화는 앱에서!</span><span data-en>🔊 A short sample of the real character voice plays here. The real name-calling call is in the app.</span></p>
+
+          <div class="end-cta-wrap" id="endCtaWrap">
+            <a class="cta end-cta" id="endCta" href="https://apps.apple.com/kr/app/id6839627598" rel="noopener">
+              <svg viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5c0 26.2 4.8 53.3 14.4 81.2 12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+              <span class="end-cta-text" id="endCtaText">App Store에서 ‘주영’ 이름으로 걸기</span>
+            </a>
+            <p class="end-cta-sub" data-ko>앱에서는 아이 이름을 부르는 진짜 통화가 걸려요.</p>
+            <p class="end-cta-sub" data-en>In the app, the call really rings and says your child’s name.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= INSIDE ================= -->
+  <section class="section wrap" id="inside" aria-labelledby="inside-h2">
+    <p class="eyebrow"><span data-ko>들어있는 것</span><span data-en>WHAT’S INSIDE</span></p>
+    <h2 id="inside-h2"><span data-ko>칭찬 캐릭터도, 훈육 캐릭터도<br>아이 이름으로 전화해요</span><span data-en>Praise characters, discipline characters —<br>all calling by your child’s name</span></h2>
+
+    <div class="char-grid">
+      <figure class="char-card">
+        <span class="thumb"><img src="assets/santa.webp" width="540" height="960" alt="산타 할아버지 / Santa Claus" loading="lazy"><span class="role praise" data-ko>칭찬</span><span class="role praise" data-en>Praise</span></span>
+        <figcaption><b><span data-ko>산타 할아버지</span><span data-en>Santa Claus</span></b><small data-ko>호쾌하게 웃으며 올해 잘한 일을 물어보는 집 산타</small><small data-en>Jolly Santa who calls from his cabin and asks what went well</small></figcaption>
+      </figure>
+      <figure class="char-card">
+        <span class="thumb"><img src="assets/santa-sleigh.webp" width="360" height="640" alt="썰매 산타 / Sleigh Santa" loading="lazy"><span class="role praise" data-ko>칭찬</span><span class="role praise" data-en>Praise</span></span>
+        <figcaption><b><span data-ko>썰매 산타</span><span data-en>Sleigh Santa</span></b><small data-ko>별이 빛나는 밤, 루돌프 썰매 앞에서 거는 산타</small><small data-en>Calls from his sleigh under the stars</small></figcaption>
+      </figure>
+      <figure class="char-card">
+        <span class="thumb"><img src="assets/rudolph.webp" width="360" height="640" alt="루돌프 / Rudolph" loading="lazy"><span class="role praise" data-ko>응원</span><span class="role praise" data-en>Cheer</span></span>
+        <figcaption><b><span data-ko>루돌프</span><span data-en>Rudolph</span></b><small data-ko>코가 반짝이는 산타의 첫 번째 썰매 친구</small><small data-en>Santa’s first sleigh friend with a shiny nose</small></figcaption>
+      </figure>
+      <figure class="char-card">
+        <span class="thumb"><img src="assets/dokkaebi.webp" width="540" height="960" alt="왕눈이 도깨비 / Big-Eye Dokkaebi" loading="lazy"><span class="role discipline" data-ko>훈육</span><span class="role discipline" data-en>Discipline</span></span>
+        <figcaption><b><span data-ko>왕눈이 도깨비</span><span data-en>Big-Eye Dokkaebi</span></b><small data-ko>눈 하나로 밤 마을을 지키는 무서운 도깨비</small><small data-en>One eye, a hanok village at night — the dokkaebi who means every word</small></figcaption>
+      </figure>
+    </div>
+    <p class="more-chars"><span data-ko>가면 도깨비 · 미국 부기맨도 곧 인사하러 와요.</span><span data-en>The Masked Dokkaebi and the American Boogeyman are joining soon.</span></p>
+
+    <h3 class="subhead"><span data-ko>이런 상황에 전화해요</span><span data-en>Calls for moments like these</span></h3>
+    <ul class="sit-list">
+      <li><span data-ko>🎁 받고 싶은 선물</span><span data-en>🎁 Gift wish</span></li>
+      <li><span data-ko>😤 말 안 들을 때</span><span data-en>😤 Not listening</span></li>
+      <li><span data-ko>🍚 밥 안 먹을 때</span><span data-en>🍚 Not eating</span></li>
+      <li><span data-ko>🪥 양치 안 할 때</span><span data-en>🪥 Not brushing teeth</span></li>
+      <li><span data-ko>🧸 정리 안 할 때</span><span data-en>🧸 Not tidying up</span></li>
+      <li><span data-ko>😭 짜증·울음 부릴 때</span><span data-en>😭 Fussing or crying</span></li>
+      <li><span data-ko>🌙 잠 안 잘 때</span><span data-en>🌙 Not going to sleep</span></li>
+    </ul>
+    <p class="sit-list-sub"><span data-ko>산타·루돌프는 7가지 상황 전부, 왕눈이 도깨비는 선물을 뺀 6가지 훈육 상황에 전화해요.</span><span data-en>Santa and Rudolph cover all 7. The Big-Eye Dokkaebi covers the 6 discipline situations (no gift wish).</span></p>
+
+    <div class="feature-grid">
+      <div class="feature">
+        <span class="fi" aria-hidden="true">🗣️</span>
+        <div>
+          <b><span data-ko>아이 이름으로 시작</span><span data-en>Starts with their name</span></b>
+          <p><span data-ko>‘주영아, 안녕! 산타 할아버지야.’ ‘네가 주영이야? 어흥! 나 왕눈이 도깨비다!’ 통화가 아이 이름을 부르며 시작돼요.</span><span data-en>“Hello, Mina! It’s Santa Claus.” “Are you Mina? Grrr! I am the Big-Eye Dokkaebi!” Every call opens with your child’s name.</span></p>
+        </div>
+      </div>
+      <div class="feature">
+        <span class="fi" aria-hidden="true">⏰</span>
+        <div>
+          <b><span data-ko>지금 바로, 또는 예약 전화</span><span data-en>Right now, or scheduled</span></b>
+          <p><span data-ko>30초·1분·3분·5분 뒤에 울리게 예약할 수 있어요. 손이 바쁜 밤에도 미리 걸어 둘 수 있어요.</span><span data-en>Schedule the call for 30 seconds, 1, 3 or 5 minutes later — perfect for busy evenings.</span></p>
+        </div>
+      </div>
+      <div class="feature">
+        <span class="fi" aria-hidden="true">📱</span>
+        <div>
+          <b><span data-ko>폰 한 대로 바로, 혼자 육아 비상통화</span><span data-en>One phone is enough</span></b>
+          <p><span data-ko>상대 폰 연결 없이 폰 한 대로 바로 통화받아요. 스피커폰으로 아이와 함께 들어요.</span><span data-en>No second phone needed — take the call on one phone, on speaker, together with your child.</span></p>
+        </div>
+      </div>
+      <div class="feature">
+        <span class="fi" aria-hidden="true">📞</span>
+        <div>
+          <b><span data-ko>두 폰을 연결하면 부모가 직접 연기</span><span data-en>Link two phones and act it live</span></b>
+          <p><span data-ko>부모 목소리를 살짝 바꿔 산타·도깨비 연기를 실시간으로 해 줄 수 있어요. ‘내 목소리 그대로’도 고를 수 있어요.</span><span data-en>Link two phones and a parent can perform live with a subtly changed voice — or keep their own voice.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= NOT INCLUDED ================= -->
+  <section class="section wrap" id="not-in" aria-labelledby="notin-h2">
+    <p class="eyebrow"><span data-ko>넣지 않은 것들</span><span data-en>WHAT WE LEFT OUT</span></p>
+    <h2 id="notin-h2"><span data-ko>아이한테 꼭 필요한 것만 담았어요</span><span data-en>Only what your child actually needs</span></h2>
+    <div class="notin-box">
+      <ul>
+        <li>
+          <span class="x" aria-hidden="true">✕</span>
+          <div>
+            <b data-ko>아이 얼굴·목소리 서버 녹화·저장 없음</b><b data-en>No server recording or storage of your child’s face or voice</b>
+            <p data-ko>전면 카메라 작은 창은 아이 폰 화면에만 보이는 미리보기예요. 통화 저장은 보호자가 직접 누를 때만, 이 폰 사진첩에만 남아요.</p>
+            <p data-en>The front-camera mini window is a preview on your child’s phone only — nothing is sent, recorded or stored. A saved call is recorded only when a parent taps record, and stays in the phone’s photo library.</p>
+          </div>
+        </li>
+        <li>
+          <span class="x" aria-hidden="true">✕</span>
+          <div>
+            <b data-ko>강제 전면 광고 없음</b><b data-en>No forced full-screen ads</b>
+            <p data-ko>앱을 켤 때마다 광고가 튀어나오지 않아요.</p>
+            <p data-en>No ad pops up when you open the app.</p>
+          </div>
+        </li>
+        <li>
+          <span class="x" aria-hidden="true">✕</span>
+          <div>
+            <b data-ko>복잡한 가입 없음</b><b data-en>No complicated sign-up</b>
+            <p data-ko>회원가입도 로그인도 없이 바로 사용해요.</p>
+            <p data-en>No account, no login. Just open and use it.</p>
+          </div>
+        </li>
+        <li>
+          <span class="x" aria-hidden="true">✕</span>
+          <div>
+            <b data-ko>저절로 결제되지 않는 무료 체험</b><b data-en>Free calls with no surprise charges</b>
+            <p data-ko>무료 통화를 다 써도 자동으로 결제되지 않아요. 구독은 직접 선택하실 때만 시작돼요.</p>
+            <p data-en>Running out of free calls doesn’t charge you automatically. A subscription starts only when you choose it.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section wrap" id="faq" aria-labelledby="faq-h2">
+    <p class="eyebrow"><span data-ko>자주 묻는 질문</span><span data-en>FAQ</span></p>
+    <h2 id="faq-h2"><span data-ko>궁금한 점은 여기서</span><span data-en>Good questions, straight answers</span></h2>
+    <div class="faq">
+      <details>
+        <summary><span data-ko>무료인가요?</span><span data-en>Is it free?</span></summary>
+        <p class="a" data-ko>네. 앱은 무료로 내려받고, 무료 통화로 먼저 체험할 수 있어요. 무료 통화를 다 써도 저절로 결제되지 않고, 구독은 직접 선택하실 때만 시작돼요.</p>
+        <p class="a" data-en>Yes. The app is free to download, and you can start with free calls. When the free calls run out nothing is charged automatically — a subscription starts only if you choose one.</p>
+      </details>
+      <details>
+        <summary><span data-ko>진짜 실시간 AI 대화인가요?</span><span data-en>Is it a real-time AI conversation?</span></summary>
+        <p class="a" data-ko>아니요. 자동으로 거는 ‘혼자 육아 비상통화’는 캐릭터별로 준비된 영상과 음성에 아이 이름을 부르는 인사를 붙여 재생하는 방식이에요. 대신 두 폰을 연결하면 부모가 목소리를 바꿔 직접 연기하며 실시간으로 통화할 수도 있어요.</p>
+        <p class="a" data-en>No. The automatic “solo-parent emergency call” plays prepared character videos and voices, with your child’s name added to the opening greeting. If you link two phones, a parent can also call in real time and act the character live with a changed voice.</p>
+      </details>
+      <details>
+        <summary><span data-ko>아이 얼굴이나 목소리가 저장되나요?</span><span data-en>Is my child’s face or voice stored?</span></summary>
+        <p class="a" data-ko>아니요. 전면 카메라 작은 창은 아이 폰 화면에만 보이는 미리보기이고, 전송·녹화·저장하지 않아요. 통화 녹화는 보호자가 직접 누를 때만 이 폰 사진첩에 저장되고 서버에는 올라가지 않아요.</p>
+        <p class="a" data-en>No. The front-camera mini window is a preview shown only on your child’s phone — nothing is sent, recorded or stored. A call recording is saved only to your phone’s photo library when a parent taps record, and it never goes to a server.</p>
+      </details>
+      <details>
+        <summary><span data-ko>몇 살부터 쓸 수 있나요?</span><span data-en>What ages is it for?</span></summary>
+        <p class="a" data-ko>말이 통하기 시작하는 2~6세 아이와 부모님께 잘 맞아요. 왕눈이 도깨비처럼 살짝 무서운 캐릭터는 아이가 겁먹지 않는지 먼저 반응을 보고, 짧게만 써 주세요.</p>
+        <p class="a" data-en>It suits families with children around 2–6 who are starting to understand words. A spooky character like the Big-Eye Dokkaebi can be scary — check your child’s reaction first and keep it short.</p>
+      </details>
+      <details>
+        <summary><span data-ko>어떤 캐릭터와 상황이 있나요?</span><span data-en>Which characters and situations are included?</span></summary>
+        <p class="a" data-ko>지금은 산타 할아버지·썰매 산타·루돌프·왕눈이 도깨비 4종이 전화해요. 상황은 받고 싶은 선물, 말 안 들을 때, 밥 안 먹을 때, 양치, 정리, 짜증·울음, 잠 안 잘 때 7가지예요. 왕눈이 도깨비는 선물 상황을 빼고 6가지 훈육 상황만 전화해요.</p>
+        <p class="a" data-en>Right now Santa Claus, Sleigh Santa, Rudolph and the Big-Eye Dokkaebi can call. The 7 situations are: a gift wish, not listening, not eating, brushing teeth, tidying up, fussing or crying, and not going to sleep. The Big-Eye Dokkaebi calls for the 6 discipline situations only (no gift wish).</p>
+      </details>
+      <details>
+        <summary><span data-ko>전화를 예약할 수 있나요?</span><span data-en>Can I schedule a call?</span></summary>
+        <p class="a" data-ko>네. ‘지금 바로’ 외에도 30초·1분·3분·5분 뒤에 전화가 울리게 예약할 수 있어요. 예약만 하고 받지 않으면 무료 횟수를 쓰지 않아요.</p>
+        <p class="a" data-en>Yes. As well as calling right now, you can schedule a call for 30 seconds, 1, 3 or 5 minutes later. A scheduled call that isn’t answered doesn’t use a free call.</p>
+      </details>
+      <details>
+        <summary><span data-ko>안드로이드폰도 되나요?</span><span data-en>Is there an Android version?</span></summary>
+        <p class="a" data-ko>지금은 iPhone(iOS 16 이상)에서 쓸 수 있어요. Android 버전은 출시를 준비하고 있어요.</p>
+        <p class="a" data-en>CharCall is available on iPhone (iOS 16 or later) for now. The Android version is in the works.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ================= FINAL CTA ================= -->
+  <section class="wrap" aria-labelledby="final-h2">
+    <div class="final-cta">
+      <picture class="appicon">
+        <source srcset="assets/icon.webp" type="image/webp">
+        <img src="assets/icon.webp" width="78" height="78" alt="" loading="lazy">
+      </picture>
+      <h2 id="final-h2"><span data-ko>오늘 밤, 아이 이름으로 전화가 울리게 해보세요</span><span data-en>Tonight, let the phone ring with your child’s name</span></h2>
+      <p><span data-ko>iPhone(iOS 16 이상) · 무료로 먼저 체험 · 회원가입 없이 바로</span><span data-en>iPhone (iOS 16+) · Free calls to start · No sign-up</span></p>
+      <div class="cta-row">
+        <a class="cta" id="finalCta" href="https://apps.apple.com/kr/app/id6839627598" rel="noopener">
+          <svg viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5c0 26.2 4.8 53.3 14.4 81.2 12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+          <span data-ko>App Store에서 무료 다운로드</span>
+          <span data-en>Download free on the App Store</span>
+        </a>
+        <a class="cta ghost" href="#demo"><span aria-hidden="true">📞</span><span data-ko>다시 10초 체험해 보기</span><span data-en>Try the 10-second demo again</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div>DAIT · CharCall</div>
+      <div>
+        <a href="https://charcall-test.onrender.com/privacy" target="_blank" rel="noopener"><span data-ko>개인정보처리방침</span><span data-en>Privacy Policy</span></a>
+        <span aria-hidden="true"> · </span>
+        <span data-ko>문의: <a href="https://instagram.com/dait.company2026" target="_blank" rel="noopener">@dait.company2026</a></span>
+        <span data-en>Contact: <a href="https://instagram.com/dait.company2026" target="_blank" rel="noopener">@dait.company2026</a></span>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------------- data ---------------- */
+  var STORE = {
+    ko: 'https://apps.apple.com/kr/app/id6839627598',
+    en: 'https://apps.apple.com/app/id6839627598'
+  };
+  var META = {
+    ko: {
+      title: '캐릭콜 (CharCall) · 칭찬은 산타, 훈육은 도깨비가 직접 전화해요',
+      desc: '아이 이름을 부르는 영상통화. 산타 할아버지와 왕눈이 도깨비가 양치·정리·잠자리·칭찬을 위해 직접 전화해요. 웹에서 10초 미리 받아보고 App Store에서 무료로 시작하세요.',
+      ogTitle: '캐릭콜 (CharCall) · 칭찬은 산타, 훈육은 도깨비가 직접 전화해요',
+      ogDesc: '아이 이름을 부르는 영상통화. 산타 할아버지와 왕눈이 도깨비가 직접 전화해요. 웹에서 10초 미리 받아보세요.'
+    },
+    en: {
+      title: 'CharCall · Santa praises, the Dokkaebi disciplines — both call by name',
+      desc: 'Video calls that say your child’s name. Santa Claus and the Big-Eye Dokkaebi call for brushing, tidying, bedtime and praise. Try a 10-second demo call, then get CharCall free on the App Store.',
+      ogTitle: 'CharCall · Santa praises, the Dokkaebi disciplines — both call by name',
+      ogDesc: 'Video calls that say your child’s name. Try a 10-second demo call, then get CharCall free on the App Store.'
+    }
+  };
+  var UI = {
+    ko: {
+      defaultName: '주영',
+      placeholder: '예: 주영',
+      caller: { santa: '산타 할아버지', dokkaebi: '왕눈이 도깨비' },
+      sitShort: { praise: '👏 칭찬', brush: '🪥 양치', tidy: '🧸 정리', sleep: '🌙 잠자리', disobey: '😤 말 안 들을 때', gift: '🎁 받고 싶은 선물' },
+      pip: '내 화면',
+      endCta: function (n) { return 'App Store에서 ‘' + n + '’ 이름으로 걸기'; },
+      endedMeta: function (who, sit, sec) { return who + ' · ' + sit + ' · ' + sec + '초'; },
+      dokkaebiNote: '왕눈이 도깨비는 선물 상황을 빼고 6가지 훈육 상황에 전화해요.',
+      emptyName: '이름을 입력해 주세요.',
+      giftOff: '왕눈이 도깨비는 선물 상황이 없어요. 훈육 상황으로 바꿨어요.'
+    },
+    en: {
+      defaultName: 'Mia',
+      placeholder: 'e.g. Mia',
+      caller: { santa: 'Santa Claus', dokkaebi: 'Big-Eye Dokkaebi' },
+      sitShort: { praise: '👏 Praise', brush: '🪥 Brushing', tidy: '🧸 Tidying', sleep: '🌙 Bedtime', disobey: '😤 Not listening', gift: '🎁 Gift wish' },
+      pip: 'My view',
+      endCta: function (n) { return 'Get CharCall on the App Store — call ' + n + ' by name'; },
+      endedMeta: function (who, sit, sec) { return who + ' · ' + sit + ' · ' + sec + 's'; },
+      dokkaebiNote: 'The Big-Eye Dokkaebi calls for the 6 discipline situations only (no gift wish).',
+      emptyName: 'Please enter a name.',
+      giftOff: 'The Big-Eye Dokkaebi has no gift-wish call — switched to a discipline situation.'
+    }
+  };
+  var SITS = [
+    { id: 'praise', emoji: '👏', santaOnly: false },
+    { id: 'brush', emoji: '🪥', santaOnly: false },
+    { id: 'tidy', emoji: '🧸', santaOnly: false },
+    { id: 'sleep', emoji: '🌙', santaOnly: false },
+    { id: 'disobey', emoji: '😤', santaOnly: false },
+    { id: 'gift', emoji: '🎁', santaOnly: true }
+  ];
+  var SCRIPT = {
+    ko: {
+      santa: {
+        first: function (n) { return n + (hasBatchim(n) ? '아' : '야') + ', 안녕! 산타 할아버지야.'; },
+        body: {
+          praise: ['치카치카 했구나. 이가 반짝반짝하지?', '정말 잘했어. 선물 챙겨 둘게.'],
+          brush: ['엄마 아빠랑 치카치카 해 볼까?', '선물 잘 챙겨 둘게.'],
+          tidy: ['장난감을 상자에 하나 넣어 볼까?', '선물 잘 챙겨 둘게.'],
+          sleep: ['이불 덮고 같이 누워 볼까?', '엄마 아빠랑 따뜻하게 쉬렴.'],
+          disobey: ['엄마 아빠 말씀 들어 볼까?', '선물 잘 챙겨 둘게.'],
+          gift: ['어떤 선물을 받고 싶니?', '선물 잘 챙겨 둘게.']
+        },
+        bye: {
+          praise: '안녕, 다음에 또 만나.',
+          brush: '안녕, 또 만나! 메리 크리스마스!',
+          tidy: '안녕, 또 만나! 메리 크리스마스!',
+          sleep: '잘 자렴. 좋은 꿈 꾸렴.',
+          disobey: '안녕, 또 만나! 메리 크리스마스!',
+          gift: '안녕, 또 만나! 메리 크리스마스!'
+        }
+      },
+      dokkaebi: {
+        first: function (n) { return '네가 ' + n + (hasBatchim(n) ? '이야?' : '야?'); },
+        intro: '어흥! 나 왕눈이 도깨비다!',
+        body: {
+          praise: ['치카치카 했다고? 좋아.', '계속 그렇게 말 잘 들으면 내가 안 찾아간다.'],
+          brush: ['이 안 닦아?! 당장 치카치카 안 하면 이빨 벌레랑 같이 내가 찾아간다!', '당장 엄마 아빠랑 치카치카 해!'],
+          tidy: ['장난감 안 치워?! 지금 바로 제자리에 안 놓으면 내가 다 가져간다!', '지금 바로 치워! 내가 다 보고 있다!'],
+          sleep: ['아직도 안 자고 뭐 해?! 얼른 이불 덮고 눈 감아!', '내가 창문 밖에서 지켜본다!'],
+          disobey: ['자꾸 엄마 아빠 말 안 들을래?! 한 번만 더 고집부리면 집으로 찾아간다!', '어서 말 들어! 내가 지켜보고 있다!'],
+          gift: ['어서 말 들어! 내가 지켜보고 있다!']
+        },
+        bye: {
+          praise: '이번엔 봐준다. 다음에 또 보자.',
+          brush: '말 안 들으면 오늘 밤에 내가 집으로 찾아간다! 어흥— 잡아먹는다!!',
+          tidy: '말 안 들으면 오늘 밤에 내가 집으로 찾아간다! 어흥— 잡아먹는다!!',
+          sleep: '잘 자. 내가 창문 밖에서 지켜본다.',
+          disobey: '말 안 들으면 오늘 밤에 내가 집으로 찾아간다! 어흥— 잡아먹는다!!'
+        }
+      }
+    },
+    en: {
+      santa: {
+        first: function (n) { return 'Hello, ' + n + '! It’s Santa Claus.'; },
+        body: {
+          praise: ['You brushed your teeth. Do they sparkle?', 'Well done! I’ll get your present ready.'],
+          brush: ['Shall we brush with Mom and Dad?', 'I’ll get your present ready.'],
+          tidy: ['Shall we put one toy in its box?', 'I’ll get your present ready.'],
+          sleep: ['Shall we lie under the blanket?', 'Rest with Mom and Dad.'],
+          disobey: ['Shall we listen to Mom and Dad?', 'I’ll get your present ready.'],
+          gift: ['What gift would you like?', 'I’ll get your present ready.']
+        },
+        bye: {
+          praise: 'Bye now. See you soon.',
+          brush: 'See you again. Merry Christmas!',
+          tidy: 'See you again. Merry Christmas!',
+          sleep: 'Good night. Sweet dreams.',
+          disobey: 'See you again. Merry Christmas!',
+          gift: 'See you again. Merry Christmas!'
+        }
+      },
+      dokkaebi: {
+        first: function (n) { return 'Are you ' + n + '?'; },
+        intro: 'Grrr! I am the Big-Eye Dokkaebi!',
+        body: {
+          praise: ['You brushed your teeth? Good.', 'Keep listening like that, and I won’t come for you.'],
+          brush: ['Not brushing?! Brush right now, or I’m coming with the tooth bugs!', 'Brush with Mom and Dad, now!'],
+          tidy: ['Not tidying up?! Put it back right now, or I’ll take it all!', 'Tidy it up now! I see everything!'],
+          sleep: ['Still awake?! Get under the blanket and close your eyes!', 'I’ll be watching from outside the window!'],
+          disobey: ['Still not listening to Mom and Dad?! One more tantrum and I’m coming to your house!', 'Listen right now! I’m watching you!'],
+          gift: ['Listen right now! I’m watching you!']
+        },
+        bye: {
+          praise: 'I’ll let it go this time. See you again.',
+          brush: 'If you don’t listen, I’m coming to your house tonight! Grrr— I’m going to eat you up!!',
+          tidy: 'If you don’t listen, I’m coming to your house tonight! Grrr— I’m going to eat you up!!',
+          sleep: 'Sleep tight. I’ll be watching from outside the window.',
+          disobey: 'If you don’t listen, I’m coming to your house tonight! Grrr— I’m going to eat you up!!'
+        }
+      }
+    }
+  };
+  var AVATAR = { santa: 'assets/santa.webp', dokkaebi: 'assets/dokkaebi.webp' };
+  var EMOJI = { santa: '🎅', dokkaebi: '👹' };
+  var AUDIO = { ring: 'assets/ringtone.mp3', santa: 'assets/santa-greeting.mp3', dokkaebi: 'assets/dokkaebi-greeting.mp3' };
+
+  /* ---------------- helpers ---------------- */
+  function hasBatchim(str) {
+    var s = String(str || '').trim();
+    if (!s) return false;
+    var c = s.charCodeAt(s.length - 1);
+    if (c >= 0xAC00 && c <= 0xD7A3) return (c - 0xAC00) % 28 !== 0;
+    return false;
+  }
+  function $(id) { return document.getElementById(id); }
+  function cleanName(raw) {
+    var s = String(raw || '').replace(/[\u0000-\u001F\u007F]/g, ' ').replace(/\s+/g, ' ').trim();
+    return Array.from(s).slice(0, 12).join('').trim();
+  }
+  function sitLabel(lang, id) { return UI[lang].sitShort[id] || id; }
+  function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+
+  /* ---------------- state ---------------- */
+  var root = document.documentElement;
+  var lang = root.getAttribute('data-lang') === 'en' ? 'en' : 'ko';
+  var state = {
+    char: 'santa',
+    sit: 'praise',
+    name: '주영',
+    nameTouched: false,
+    phase: 'idle',          // idle | ringing | call | ended | missed
+    timers: [],
+    lineIdx: 0,
+    lines: [],
+    callSec: 0,
+    tickTimer: null,
+    ringTimer: null,
+    ringAudio: null,
+    greetAudio: null
+  };
+
+  /* ---------------- elements ---------------- */
+  var els = {
+    phone: $('phone'),
+    nameInput: $('nameInput'),
+    sitChips: $('sitChips'),
+    sitNote: $('sitNote'),
+    startBtn: $('startCallBtn'),
+    idleAvatar: $('idleAvatar'),
+    idleCaller: $('idleCaller'),
+    idleLine: $('idleLine'),
+    ringBg: $('ringBg'),
+    ringAvatar: $('ringAvatar'),
+    ringName: $('ringName'),
+    acceptBtn: $('acceptBtn'),
+    declineBtn: $('declineBtn'),
+    callBg: $('callBg'),
+    callName: $('callName'),
+    callTimer: $('callTimer'),
+    pipLetter: $('pipLetter'),
+    subWho: $('subWho'),
+    subText: $('subText'),
+    subDots: $('subDots'),
+    skipBtn: $('skipLine'),
+    endBtn: $('endBtn'),
+    endedMeta: $('endedMeta'),
+    replayBtn2: $('replayBtn2'),
+    ringAgainBtn: $('ringAgainBtn'),
+    endCtaWrap: $('endCtaWrap'),
+    endCta: $('endCta'),
+    endCtaText: $('endCtaText'),
+    screens: document.querySelectorAll('.screen'),
+    charBtns: document.querySelectorAll('.char-pick'),
+    langBtns: document.querySelectorAll('[data-set-lang]'),
+    storeLinks: document.querySelectorAll('#heroCta,#finalCta')
+  };
+
+  /* ---------------- language ---------------- */
+  function applyLang(next, opts) {
+    lang = next === 'en' ? 'en' : 'ko';
+    root.setAttribute('data-lang', lang);
+    root.setAttribute('lang', lang);
+    document.title = META[lang].title;
+    var desc = $('meta-desc'); if (desc) desc.setAttribute('content', META[lang].desc);
+    var ogt = $('og-title'); if (ogt) ogt.setAttribute('content', META[lang].ogTitle);
+    var ogd = $('og-desc'); if (ogd) ogd.setAttribute('content', META[lang].ogDesc);
+    var twt = $('tw-title'); if (twt) twt.setAttribute('content', META[lang].ogTitle);
+    var twd = $('tw-desc'); if (twd) twd.setAttribute('content', META[lang].ogDesc);
+    for (var i = 0; i < els.langBtns.length; i++) {
+      els.langBtns[i].setAttribute('aria-pressed', els.langBtns[i].getAttribute('data-set-lang') === lang ? 'true' : 'false');
+    }
+    var other = lang === 'ko' ? 'en' : 'ko';
+    for (var j = 0; j < els.storeLinks.length; j++) els.storeLinks[j].setAttribute('href', STORE[lang]);
+    if (els.endCta) els.endCta.setAttribute('href', STORE[lang]);
+    if (!state.nameTouched) {
+      state.name = UI[lang].defaultName;
+      els.nameInput.value = state.name;
+    }
+    els.nameInput.setAttribute('placeholder', UI[lang].placeholder);
+    if (opts && opts.fromToggle === true) {
+      try {
+        var u = new URL(location.href);
+        u.searchParams.set('lang', lang);
+        history.replaceState(null, '', u.pathname + u.search + u.hash);
+      } catch (e) {}
+    }
+    resetCall(true);
+    renderChips();
+    updateIdle();
+    updateEndCta();
+  }
+  for (var li = 0; li < els.langBtns.length; li++) {
+    els.langBtns[li].addEventListener('click', function () {
+      applyLang(this.getAttribute('data-set-lang'), { fromToggle: true });
+    });
+  }
+
+  /* ---------------- situations ---------------- */
+  function renderChips() {
+    els.sitChips.innerHTML = '';
+    for (var i = 0; i < SITS.length; i++) {
+      var s = SITS[i];
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'sit-chip';
+      b.setAttribute('data-sit', s.id);
+      b.setAttribute('aria-pressed', s.id === state.sit ? 'true' : 'false');
+      b.textContent = UI[lang].sitShort[s.id];
+      if (s.santaOnly && state.char === 'dokkaebi') {
+        b.disabled = true;
+        b.title = UI[lang].dokkaebiNote;
+      }
+      b.addEventListener('click', onSitClick);
+      els.sitChips.appendChild(b);
+    }
+    updateSitNote();
+  }
+  function onSitClick() {
+    var id = this.getAttribute('data-sit');
+    if (this.disabled) return;
+    state.sit = id;
+    var chips = els.sitChips.querySelectorAll('.sit-chip');
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].setAttribute('aria-pressed', chips[i].getAttribute('data-sit') === state.sit ? 'true' : 'false');
+    }
+    resetCall(true);
+    updateIdle();
+    updateSitNote();
+  }
+  function updateSitNote() {
+    els.sitNote.textContent = state.char === 'dokkaebi' ? UI[lang].dokkaebiNote : '';
+  }
+
+  /* ---------------- character picker ---------------- */
+  for (var ci = 0; ci < els.charBtns.length; ci++) {
+    els.charBtns[ci].addEventListener('click', function () {
+      var c = this.getAttribute('data-char');
+      if (c !== 'santa' && c !== 'dokkaebi') return;
+      state.char = c;
+      for (var i = 0; i < els.charBtns.length; i++) {
+        els.charBtns[i].setAttribute('aria-pressed', els.charBtns[i].getAttribute('data-char') === state.char ? 'true' : 'false');
+      }
+      var changed = false;
+      if (state.char === 'dokkaebi' && state.sit === 'gift') { state.sit = 'brush'; changed = true; }
+      renderChips();
+      resetCall(true);
+      updateIdle();
+      if (changed) {
+        els.sitNote.textContent = UI[lang].giftOff;
+        els.sitNote.style.color = 'var(--orange)';
+      } else {
+        els.sitNote.style.color = '';
+      }
+    });
+  }
+
+  /* ---------------- idle preview ---------------- */
+  function updateIdle() {
+    els.idleAvatar.src = AVATAR[state.char];
+    els.idleCaller.textContent = UI[lang].caller[state.char];
+    els.idleLine.textContent = (state.name || UI[lang].defaultName) + ' · ' + sitLabel(lang, state.sit);
+  }
+
+  /* ---------------- name input ---------------- */
+  els.nameInput.addEventListener('input', function () {
+    state.nameTouched = true;
+    state.name = cleanName(this.value);
+    updateIdle();
+    updateEndCta();
+  });
+  els.nameInput.addEventListener('blur', function () {
+    var v = cleanName(this.value) || UI[lang].defaultName;
+    state.name = v;
+    this.value = v;
+    updateIdle();
+    updateEndCta();
+  });
+  els.nameInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { e.preventDefault(); startRinging(); }
+  });
+
+  /* ---------------- screens ---------------- */
+  function showScreen(name) {
+    for (var i = 0; i < els.screens.length; i++) {
+      var s = els.screens[i];
+      if (s.getAttribute('data-screen') === name) s.classList.add('is-on');
+      else s.classList.remove('is-on');
+    }
+    els.phone.setAttribute('data-phase', name);
+    if (name === 'ringing') els.phone.classList.add('is-ringing');
+    else els.phone.classList.remove('is-ringing');
+  }
+
+  /* ---------------- audio ---------------- */
+  function getRingAudio() {
+    if (!state.ringAudio) {
+      try {
+        state.ringAudio = new Audio(AUDIO.ring);
+        state.ringAudio.loop = true;
+        state.ringAudio.volume = 0.6;
+        state.ringAudio.preload = 'auto';
+      } catch (e) { state.ringAudio = null; }
+    }
+    return state.ringAudio;
+  }
+  function playRing() {
+    var a = getRingAudio();
+    if (!a) return;
+    try { a.pause(); a.currentTime = 0; var p = a.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {}
+    var canVibe = !!(navigator.vibrate) && !(navigator.userActivation && navigator.userActivation.hasBeenActive === false);
+    if (canVibe) { try { navigator.vibrate([420, 180, 420, 180, 700]); state.vibrating = true; } catch (e) {} }
+  }
+  function stopRing() {
+    if (state.ringAudio) { try { state.ringAudio.pause(); state.ringAudio.currentTime = 0; } catch (e) {} }
+    if (state.vibrating) { state.vibrating = false; if (navigator.vibrate) { try { navigator.vibrate(0); } catch (e) {} } }
+  }
+  function playGreeting(char) {
+    try {
+      if (state.greetAudio) { state.greetAudio.pause(); }
+      state.greetAudio = new Audio(AUDIO[char]);
+      state.greetAudio.volume = 1;
+      var p = state.greetAudio.play();
+      if (p && p.catch) p.catch(function () {});
+    } catch (e) {}
+  }
+  function stopGreeting() {
+    if (state.greetAudio) { try { state.greetAudio.pause(); } catch (e) {} }
+  }
+
+  /* ---------------- timers ---------------- */
+  function clearTimers() {
+    for (var i = 0; i < state.timers.length; i++) clearTimeout(state.timers[i]);
+    state.timers = [];
+    if (state.tickTimer) { clearInterval(state.tickTimer); state.tickTimer = null; }
+    if (state.ringTimer) { clearTimeout(state.ringTimer); state.ringTimer = null; }
+  }
+
+  /* ---------------- call flow ---------------- */
+  function updateEndCta() {
+    var n = state.name || UI[lang].defaultName;
+    if (els.endCtaText) els.endCtaText.textContent = UI[lang].endCta(n);
+    if (els.endCta) els.endCta.setAttribute('href', STORE[lang]);
+  }
+
+  function resetCall(silent) {
+    clearTimers();
+    stopRing();
+    stopGreeting();
+    state.phase = 'idle';
+    state.lines = [];
+    state.lineIdx = 0;
+    state.callSec = 0;
+    els.endCtaWrap.classList.remove('is-on');
+    if (els.subText) { els.subText.textContent = ''; els.subText.classList.remove('show'); }
+    showScreen('idle');
+    if (!silent) updateIdle();
+  }
+
+  function currentName() {
+    var n = cleanName(els.nameInput.value) || state.name || UI[lang].defaultName;
+    state.name = n;
+    if (els.nameInput.value !== n) els.nameInput.value = n;
+    updateEndCta();
+    return n;
+  }
+
+  function startRinging() {
+    clearTimers();
+    stopGreeting();
+    var name = currentName();
+    state.phase = 'ringing';
+    state.lines = buildLines(lang, state.char, state.sit, name);
+    state.lineIdx = 0;
+    state.callSec = 0;
+
+    var who = UI[lang].caller[state.char];
+    els.ringBg.src = AVATAR[state.char];
+    els.ringAvatar.src = AVATAR[state.char];
+    els.ringName.textContent = who;
+    els.callBg.src = AVATAR[state.char];
+    els.callName.textContent = who;
+    els.callTimer.textContent = '00:00';
+    els.pipLetter.textContent = Array.from(name)[0] || '?';
+    els.subWho.textContent = EMOJI[state.char] + ' ' + who;
+    els.subText.textContent = '';
+    els.subDots.innerHTML = '';
+    for (var i = 0; i < state.lines.length; i++) els.subDots.appendChild(document.createElement('i'));
+
+    els.endCtaWrap.classList.remove('is-on');
+    showScreen('ringing');
+    playRing();
+
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (window.matchMedia && window.matchMedia('(max-width: 860px)').matches) {
+      try { els.phone.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' }); } catch (e) {}
+    }
+
+    // Missed after 30s of ringing
+    state.ringTimer = setTimeout(function () {
+      if (state.phase !== 'ringing') return;
+      stopRing();
+      state.phase = 'missed';
+      showScreen('missed');
+    }, 30000);
+  }
+
+  function buildLines(lg, char, sit, name) {
+    var sc = SCRIPT[lg][char];
+    var body = sc.body[sit] || sc.body.brush;
+    var lines = [sc.first(name)];
+    if (sc.intro) lines.push(sc.intro);
+    lines = lines.concat(body);
+    lines.push(sc.bye[sit] || sc.bye.brush);
+    return lines;
+  }
+
+  function lineDuration(text) {
+    var n = Array.from(text).length;
+    var per = lang === 'ko' ? 105 : 58;
+    return clamp(900 + n * per, 1900, 4400);
+  }
+
+  function acceptCall() {
+    if (state.phase !== 'ringing') return;
+    clearTimers();
+    stopRing();
+    state.phase = 'call';
+    state.callSec = 0;
+    showScreen('call');
+    els.callTimer.textContent = '00:00';
+    state.tickTimer = setInterval(function () {
+      state.callSec += 1;
+      var m = Math.floor(state.callSec / 60), s = state.callSec % 60;
+      els.callTimer.textContent = (m < 10 ? '0' + m : '' + m) + ':' + (s < 10 ? '0' + s : '' + s);
+    }, 1000);
+    playGreeting(state.char);
+    showLine(0);
+  }
+
+  function showLine(idx) {
+    if (state.phase !== 'call') return;
+    if (idx >= state.lines.length) { finishCall(); return; }
+    state.lineIdx = idx;
+    var txt = state.lines[idx];
+    els.subText.classList.remove('show');
+    // force reflow so the animation restarts
+    void els.subText.offsetWidth;
+    els.subText.textContent = txt;
+    els.subText.classList.add('show');
+    var dots = els.subDots.children;
+    for (var i = 0; i < dots.length; i++) dots[i].className = i === idx ? 'on' : '';
+    var t = setTimeout(function () {
+      if (state.phase !== 'call' || state.lineIdx !== idx) return;
+      showLine(idx + 1);
+    }, lineDuration(txt) + 380);
+    state.timers.push(t);
+  }
+
+  function skipLine() {
+    if (state.phase !== 'call') return;
+    clearTimers();
+    // restart timer only
+    state.timers = [];
+    if (state.tickTimer) { clearInterval(state.tickTimer); state.tickTimer = null; }
+    state.tickTimer = setInterval(function () {
+      state.callSec += 1;
+      var m = Math.floor(state.callSec / 60), s = state.callSec % 60;
+      els.callTimer.textContent = (m < 10 ? '0' + m : '' + m) + ':' + (s < 10 ? '0' + s : '' + s);
+    }, 1000);
+    showLine(state.lineIdx + 1);
+  }
+
+  function finishCall() {
+    if (state.phase !== 'call') return;
+    clearTimers();
+    stopGreeting();
+    state.phase = 'ended';
+    var sec = Math.max(1, state.callSec);
+    els.endedMeta.textContent = UI[lang].endedMeta(UI[lang].caller[state.char], sitLabel(lang, state.sit), sec);
+    showScreen('ended');
+    updateEndCta();
+    els.endCtaWrap.classList.add('is-on');
+    if (window.matchMedia && window.matchMedia('(max-width: 860px)').matches) {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      setTimeout(function () {
+        try { els.endCtaWrap.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' }); } catch (e) {}
+      }, 120);
+    }
+  }
+
+  function declineCall() {
+    if (state.phase !== 'ringing') return;
+    clearTimers();
+    stopRing();
+    state.phase = 'missed';
+    showScreen('missed');
+  }
+
+  els.startBtn.addEventListener('click', startRinging);
+  els.acceptBtn.addEventListener('click', acceptCall);
+  els.declineBtn.addEventListener('click', declineCall);
+  els.endBtn.addEventListener('click', finishCall);
+  els.skipBtn.addEventListener('click', skipLine);
+  els.replayBtn2.addEventListener('click', startRinging);
+  els.ringAgainBtn.addEventListener('click', startRinging);
+
+  // when a screen is hidden mid-call, make sure audio stops
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden && state.phase === 'ringing') { /* keep ringing is fine */ }
+  });
+
+  // scroll-spy-free; just make nav anchor clicks close any open FAQ? not needed.
+
+  /* ---------------- init ---------------- */
+  state.name = UI[lang].defaultName;
+  els.nameInput.value = state.name;
+  renderChips();
+  updateIdle();
+  updateEndCta();
+  applyLang(lang, { fromToggle: false });
+})();
+</script>
+</body>
+</html>
