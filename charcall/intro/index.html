@@ -6,20 +6,20 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0B132B">
 <title>캐릭콜 (CharCall) · 칭찬은 산타, 훈육은 도깨비가 직접 전화해요</title>
-<meta name="description" id="meta-desc" content="아이 이름을 부르는 영상통화. 산타 할아버지와 왕눈이 도깨비가 양치·정리·잠자리·칭찬을 위해 직접 전화해요. 웹에서 10초 미리 받아보고 App Store에서 무료로 시작하세요.">
+<meta name="description" id="meta-desc" content="아이 이름을 부르는 영상통화. 산타 할아버지와 왕눈이 도깨비가 양치·정리·잠자리·칭찬을 위해 직접 전화해요. 웹에서 10초 바로 체험하고 App Store에서 무료로 시작하세요.">
 <link rel="canonical" href="https://daitcompany2026-sketch.github.io/qrphoto-releases/charcall/intro/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://daitcompany2026-sketch.github.io/qrphoto-releases/charcall/intro/">
 <meta property="og:site_name" content="CharCall (캐릭콜)">
 <meta property="og:title" id="og-title" content="캐릭콜 (CharCall) · 칭찬은 산타, 훈육은 도깨비가 직접 전화해요">
-<meta property="og:description" id="og-desc" content="아이 이름을 부르는 영상통화. 산타 할아버지와 왕눈이 도깨비가 직접 전화해요. 웹에서 10초 미리 받아보세요.">
+<meta property="og:description" id="og-desc" content="아이 이름을 부르는 영상통화. 산타 할아버지와 왕눈이 도깨비가 직접 전화해요. 웹에서 10초 바로 체험해 보세요.">
 <meta property="og:image" content="https://daitcompany2026-sketch.github.io/qrphoto-releases/charcall/intro/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" id="tw-title" content="캐릭콜 (CharCall) · 칭찬은 산타, 훈육은 도깨비가 직접 전화해요">
-<meta name="twitter:description" id="tw-desc" content="아이 이름을 부르는 영상통화. 웹에서 10초 미리 받아보세요.">
+<meta name="twitter:description" id="tw-desc" content="아이 이름을 부르는 영상통화. 웹에서 10초 바로 체험해 보세요.">
 <meta name="twitter:image" content="https://daitcompany2026-sketch.github.io/qrphoto-releases/charcall/intro/assets/og.jpg">
 <link rel="icon" type="image/webp" href="assets/icon.webp">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
@@ -139,6 +139,12 @@ h1 em{font-style:normal;color:var(--orange);background:linear-gradient(180deg,#F
 .caller-pill img{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:center 16%;flex:none;box-shadow:0 0 0 2px rgba(244,162,97,.55)}
 .caller-pill b{display:block;font-size:13.5px;line-height:1.25;color:#fff;font-weight:800}
 .caller-pill span{display:block;font-size:11.5px;line-height:1.3;color:var(--orange);font-weight:700}
+.live-strip{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:7px 9px;margin:16px auto 0;max-width:580px;padding:9px 14px;border-radius:16px;background:linear-gradient(180deg,rgba(230,57,70,.15) 0%,rgba(230,57,70,.05) 100%);border:1px solid rgba(230,57,70,.45);box-shadow:0 10px 26px rgba(230,57,70,.12);font-size:12.5px;line-height:1.5;font-weight:600;color:#F3DCE0;word-break:keep-all}
+.live-strip b{color:#fff;font-weight:800}
+.live-pill{display:inline-flex;align-items:center;gap:6px;flex:none;padding:3px 9px;border-radius:999px;background:var(--red);color:#fff;font-size:10.5px;font-weight:900;letter-spacing:.05em;white-space:nowrap;box-shadow:0 4px 12px rgba(230,57,70,.4)}
+.live-pill i{display:block;width:6px;height:6px;border-radius:50%;background:#fff;animation:live-blink 1.4s ease-in-out infinite}
+@keyframes live-blink{0%,100%{opacity:1}50%{opacity:.25}}
+.live-mini{display:inline-block;margin-right:6px;padding:2px 8px;border-radius:999px;background:var(--red);color:#fff;font-size:10.5px;font-weight:900;letter-spacing:.05em;vertical-align:1px;white-space:nowrap}
 
 /* ---------- sections ---------- */
 .section{position:relative;z-index:2;padding-top:68px;scroll-margin-top:62px}
@@ -233,7 +239,10 @@ h1 em{font-style:normal;color:var(--orange);background:linear-gradient(180deg,#F
 .fg{position:relative;z-index:2;display:flex;flex-direction:column;height:100%;width:100%}
 
 /* idle */
-.screen-idle{align-items:center;justify-content:center;text-align:center;padding:40px 22px 30px;gap:10px;background:radial-gradient(120% 80% at 50% 0%,#1d2a4d 0%,#0a1024 62%,#050813 100%)}
+.screen-idle{align-items:center;justify-content:center;text-align:center;background:#0a1024}
+.screen-idle .idle-bg{object-position:center 16%;opacity:.72;filter:saturate(.95) brightness(.82)}
+.screen-idle .idle-shade{background:linear-gradient(180deg,rgba(5,8,19,.32) 0%,rgba(5,8,19,.16) 30%,rgba(5,8,19,.72) 66%,rgba(5,8,19,.97) 100%)}
+.screen-idle .fg{align-items:center;justify-content:flex-end;text-align:center;padding:28px 20px 22px;gap:7px}
 .idle-avatar{width:82px;height:82px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 2px rgba(244,162,97,.7),0 10px 24px rgba(0,0,0,.5)}
 .idle-avatar img{width:100%;height:100%;object-fit:cover;object-position:center 16%;display:block}
 .idle-title{margin:6px 0 0;font-size:16.5px;font-weight:800;color:#fff;line-height:1.35}
@@ -313,27 +322,44 @@ h1 em{font-style:normal;color:var(--orange);background:linear-gradient(180deg,#F
 .skip-line{appearance:none;border:0;background:transparent;color:#C9D3E8;font-size:11.5px;font-weight:800;cursor:pointer;padding:4px 6px;border-radius:8px;letter-spacing:.01em}
 .skip-line:hover{color:#fff}
 .call-ctrl{display:flex;justify-content:center;align-items:center;gap:16px;padding:2px 0 22px}
-.ctl{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.13);display:grid;place-items:center;color:#fff}
+.ctl{width:46px;height:46px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.13);display:grid;place-items:center;color:#fff;cursor:pointer;transition:background .15s,border-color .15s,transform .12s ease;-webkit-appearance:none;appearance:none}
+.ctl:active{transform:scale(.94)}
 .ctl svg{width:20px;height:20px}
 .ctl.deco{pointer-events:none;opacity:.92}
+.ctl .ic-off{display:none}
+.ctl.is-off{background:rgba(230,57,70,.42);border-color:rgba(244,162,97,.6)}
+.ctl.is-off .ic-on{display:none}
+.ctl.is-off .ic-off{display:block}
 .ctl.end{width:56px;height:56px;border:0;background:linear-gradient(180deg,#FF5B50,#E63946);box-shadow:0 10px 22px rgba(230,57,70,.45);cursor:pointer}
 .ctl.end:active{transform:scale(.94)}
 .ctl.end svg{width:24px;height:24px;transform:rotate(135deg)}
 
 /* ended */
-.screen-ended{align-items:center;justify-content:center;text-align:center;padding:44px 24px 30px;gap:8px;background:radial-gradient(120% 90% at 50% 0%,#243462 0%,#0d1532 55%,#050813 100%)}
-.ended-check{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:rgba(48,209,88,.16);border:2px solid rgba(48,209,88,.6);font-size:28px;line-height:1;margin-bottom:4px}
-.ended-title{margin:0;font-size:20px;font-weight:800;color:#fff;line-height:1.3}
-.ended-meta{margin:0;font-size:12px;font-weight:700;color:var(--orange);letter-spacing:.01em}
-.ended-msg{margin:6px 0 0;font-size:13px;line-height:1.65;color:#B8C3DA;max-width:220px}
-.ended-replay{margin-top:14px;display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07);color:#fff;font-size:12.5px;font-weight:800;cursor:pointer}
-.ended-replay:active{transform:scale(.97)}
+.screen-ended{background:#0a1024}
+.screen-ended .ended-bg{object-position:center 14%}
+.screen-ended .ended-shade{background:linear-gradient(180deg,rgba(5,8,19,.5) 0%,rgba(5,8,19,.06) 30%,rgba(5,8,19,.1) 52%,rgba(5,8,19,.86) 82%,rgba(5,8,19,.97) 100%)}
+.screen-ended .fg{justify-content:space-between;padding:44px 13px 14px}
+.ended-head{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.ended-check{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(48,209,88,.22);border:2px solid rgba(48,209,88,.72);font-size:19px;line-height:1;margin-bottom:2px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.ended-title{margin:0;font-size:17.5px;font-weight:800;color:#fff;line-height:1.3;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.ended-meta{margin:0;font-size:11.5px;font-weight:800;color:var(--orange-soft);letter-spacing:.01em;text-shadow:0 1px 6px rgba(0,0,0,.65)}
+.ended-msg{margin:5px 0 0;font-size:12px;line-height:1.5;color:#D5DCEC;max-width:225px;text-align:center;text-shadow:0 1px 6px rgba(0,0,0,.65)}
+.ended-bottom{display:flex;flex-direction:column;gap:8px;width:100%}
+.ended-appstore{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;padding:11px 10px;border-radius:14px;border:0;cursor:pointer;background:linear-gradient(180deg,#F14A5C 0%,#E63946 52%,#CC2C39 100%);box-shadow:0 10px 24px rgba(230,57,70,.42),0 1px 0 rgba(255,255,255,.2) inset;color:#fff;font-size:12.5px;font-weight:800;line-height:1.32;letter-spacing:-.01em;text-align:center;text-decoration:none;transition:transform .15s ease}
+.ended-appstore:active{transform:translateY(1px)}
+.ended-appstore svg{flex:none;width:16px;height:16px;fill:#fff}
+.ended-replay{display:inline-flex;align-items:center;justify-content:center;gap:6px;width:100%;padding:9px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(8,13,30,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#fff;font-size:12.5px;font-weight:800;cursor:pointer}
+.ended-replay:active{transform:scale(.98)}
 
 /* missed */
-.screen-missed{align-items:center;justify-content:center;text-align:center;padding:44px 24px 30px;gap:8px;background:radial-gradient(120% 90% at 50% 0%,#2c2440 0%,#0d1532 55%,#050813 100%)}
+.screen-missed{background:#0a1024}
+.screen-missed .missed-bg{object-position:center 16%;opacity:.6;filter:saturate(.85) brightness(.72)}
+.screen-missed .call-shade{background:linear-gradient(180deg,rgba(5,8,19,.42) 0%,rgba(5,8,19,.62) 60%,rgba(5,8,19,.95) 100%)}
+.screen-missed .fg{align-items:center;justify-content:center;text-align:center;padding:44px 24px 30px;gap:8px}
 .missed-ico{font-size:38px;line-height:1}
 .missed-title{margin:4px 0 0;font-size:19px;font-weight:800;color:#fff}
 .missed-msg{margin:0;font-size:12.5px;color:#AEBAD2}
+.screen-missed .ended-replay{width:auto;min-width:156px;padding:10px 18px;margin-top:6px}
 
 .phone-note{margin:0;max-width:300px;text-align:center;font-size:11.5px;line-height:1.6;color:var(--faint)}
 
@@ -355,6 +381,24 @@ h1 em{font-style:normal;color:var(--orange);background:linear-gradient(180deg,#F
 
 /* ---------- inside ---------- */
 .char-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:26px 0 0}
+.lineup{margin:18px 0 0;padding:16px 14px 14px;border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.055) 0%,rgba(255,255,255,.02) 100%);border:1px solid var(--line);box-shadow:0 16px 40px rgba(4,8,22,.28)}
+.lineup-head{text-align:center}
+.lineup-title{margin:0;font-size:16.5px;font-weight:800;color:#fff;letter-spacing:-.01em;line-height:1.35}
+.lineup-title span{color:var(--orange)}
+.lineup-sub{margin:5px auto 0;max-width:520px;font-size:12.5px;line-height:1.6;color:var(--muted)}
+.lineup-soon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 0}
+.lineup-card{position:relative;display:flex;align-items:center;gap:10px;padding:12px 12px 11px;border-radius:16px;background:linear-gradient(180deg,rgba(244,162,97,.13) 0%,rgba(244,162,97,.04) 100%);border:1px solid rgba(244,162,97,.42)}
+.lineup-card .li-ico{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-size:22px;line-height:1;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+.lineup-card b{display:block;font-size:14.5px;font-weight:800;color:#fff;line-height:1.3}
+.lineup-card small{display:block;margin-top:2px;font-size:11px;line-height:1.45;color:var(--muted)}
+.lineup-badge{position:absolute;top:-9px;right:10px;padding:2px 8px;border-radius:999px;background:linear-gradient(180deg,#FFD2A3,#F4A261);color:#2A1708;font-size:10px;font-weight:900;line-height:1.5;letter-spacing:.01em;white-space:nowrap;box-shadow:0 4px 10px rgba(0,0,0,.3)}
+.lineup-chips{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:8px}
+.lineup-chip{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:13px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);min-width:0}
+.lineup-chip .li-ico{flex:none;font-size:19px;line-height:1}
+.lineup-chip .li-tx{min-width:0}
+.lineup-chip b{display:block;font-size:12.5px;font-weight:800;color:#E9EEFA;line-height:1.3}
+.lineup-chip small{display:block;margin-top:1px;font-size:10.5px;line-height:1.4;color:var(--faint)}
+.lineup-more{margin:11px 0 0;text-align:center;font-size:11.5px;font-weight:700;color:var(--faint)}
 .char-card{margin:0;border-radius:20px;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.065),rgba(255,255,255,.022));border:1px solid var(--line);box-shadow:0 16px 40px rgba(4,8,22,.32)}
 .char-card .thumb{position:relative;display:block;width:100%;aspect-ratio:3 / 4;overflow:hidden;background:#0e1630}
 .char-card .thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 20%;transition:transform .35s ease}
@@ -372,6 +416,9 @@ h1 em{font-style:normal;color:var(--orange);background:linear-gradient(180deg,#F
 .sit-list-sub{margin:10px 0 0;text-align:center;font-size:12.5px;line-height:1.6;color:var(--faint)}
 .feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0 0}
 .feature{display:flex;gap:13px;padding:17px 17px 16px;border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,.058),rgba(255,255,255,.02));border:1px solid var(--line)}
+.feature-live{border-color:rgba(230,57,70,.55);background:linear-gradient(180deg,rgba(230,57,70,.17) 0%,rgba(244,162,97,.05) 100%);box-shadow:0 16px 40px rgba(230,57,70,.16)}
+.feature-live b{font-size:16.5px}
+.feature-live p b{color:#fff;font-weight:800}
 .feature .fi{flex:none;font-size:22px;line-height:1.3}
 .feature b{display:block;font-size:15.5px;font-weight:800;color:#fff;line-height:1.35}
 .feature p{margin:5px 0 0;font-size:13.5px;line-height:1.65;color:var(--muted)}
@@ -421,11 +468,20 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
   .demo-grid{grid-template-columns:1fr;gap:20px}
   .demo-card{padding:16px;border-radius:24px}
   .char-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .lineup-soon{grid-template-columns:1fr;gap:12px}
+  .lineup-chips{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .lineup-chip{padding:8px 8px;gap:6px}
+  .lineup-chip .li-ico{font-size:17px}
+  .lineup-chip b{font-size:11.5px}
+  .lineup-chip small{font-size:10px}
   .feature-grid{grid-template-columns:1fr;gap:10px}
   .phone{width:min(292px,80vw)}
 }
 @media(max-width:380px){
   .wrap{padding:0 16px}
+  .lineup{padding:14px 10px 12px}
+  .lineup-chips{grid-template-columns:1fr}
+  .lineup-chip{flex-direction:row}
   h1{font-size:27px}
   .cta{font-size:15.5px;min-height:56px;padding:12px 14px}
   .demo-card{padding:14px}
@@ -436,7 +492,7 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .snow,.phone.is-ringing,.ra-accept button,.end-cta,.ring-head i,.screen-ringing.is-on .call-bg,.screen-ringing.is-on .ring-body{animation:none}
+  .snow,.phone.is-ringing,.ra-accept button,.end-cta,.ring-head i,.live-pill i,.screen-ringing.is-on .call-bg,.screen-ringing.is-on .ring-body{animation:none}
   .sub-text.show,.end-cta-wrap.is-on{animation:none}
   .char-card .thumb img{transition:none}
 }
@@ -447,6 +503,10 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
 <div class="snow" aria-hidden="true"></div>
 <div class="snow far" aria-hidden="true"></div>
 
+<audio id="auRing" src="assets/ringtone.mp3" preload="auto" loop playsinline></audio>
+<audio id="auVoiceSanta" src="assets/santa-greeting.mp3" preload="auto" playsinline></audio>
+<audio id="auVoiceDokkaebi" src="assets/dokkaebi-greeting.mp3" preload="auto" playsinline></audio>
+
 <header class="topbar">
   <div class="wrap topbar-in">
     <a class="brand" href="#top" aria-label="CharCall">
@@ -455,7 +515,7 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
     </a>
     <nav class="nav-links" aria-label="Sections">
       <a href="#how"><span data-ko>사용법</span><span data-en>How it works</span></a>
-      <a href="#demo"><span data-ko>10초 체험</span><span data-en>10-second demo</span></a>
+      <a href="#demo"><span data-ko>10초 바로 체험</span><span data-en>10-sec demo</span></a>
       <a href="#inside"><span data-ko>캐릭터</span><span data-en>Characters</span></a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -486,6 +546,11 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
       <span data-ko>아이 이름을 부르는 영상통화. 산타 할아버지와 왕눈이 도깨비가 아이에게 직접 전화해요. 양치부터 잠자리까지, 한 통이면 충분해요.</span>
       <span data-en>Video calls that say your child’s name. Santa Claus and the Big-Eye Dokkaebi ring your child directly — from brushing teeth to bedtime, one call is all it takes.</span>
     </p>
+    <p class="live-strip">
+      <span class="live-pill"><i aria-hidden="true"></i>LIVE 양방향</span>
+      <span data-ko>폰 두 대를 연결하면 엄마·아빠가 뒤에서 대사와 타이밍을 직접 조종하는 <b>실시간 라이브 통화</b>도 할 수 있어요!</span>
+      <span data-en>Link two phones and Mom or Dad runs the lines and timing from behind — a <b>real-time two-way live call</b>!</span>
+    </p>
 
     <div class="cta-row">
       <a class="cta" id="heroCta" href="https://apps.apple.com/kr/app/id6839627598" rel="noopener">
@@ -495,8 +560,8 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
       </a>
       <a class="cta ghost" href="#demo">
         <span aria-hidden="true">📞</span>
-        <span data-ko>웹에서 10초 미리 받아보기</span>
-        <span data-en>Try a 10-second demo call</span>
+        <span data-ko>10초 바로 체험하기</span>
+        <span data-en>Try 10-sec demo now</span>
       </a>
     </div>
     <p class="play-note">
@@ -555,9 +620,9 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
 
   <!-- ================= DEMO ================= -->
   <section class="section wrap" id="demo" aria-labelledby="demo-h2">
-    <p class="eyebrow"><span data-ko>✨ 웹 10초 미리 받아보기</span><span data-en>✨ 10-SECOND WEB DEMO</span></p>
-    <h2 id="demo-h2"><span data-ko>내 아이 이름으로 전화를 받아보세요</span><span data-en>Get a call made for your child</span></h2>
-    <p class="section-lead"><span data-ko>이름을 넣고 캐릭터와 상황을 고른 뒤 버튼을 누르면, 실제 앱처럼 전화가 울려요. 받아서 자막과 목소리를 미리 들어보세요.</span><span data-en>Enter a name, choose a character and a situation, then tap the button. The phone rings just like the app — answer to preview the subtitles and voice.</span></p>
+    <p class="eyebrow"><span data-ko>✨ 10초 바로 체험</span><span data-en>✨ TRY IT NOW · 10 SECONDS</span></p>
+    <h2 id="demo-h2"><span data-ko>10초 바로 체험하기</span><span data-en>Try the 10-second demo now</span></h2>
+    <p class="section-lead"><span data-ko>내 아이 이름으로 전화를 받아보세요. 이름을 넣고 캐릭터와 상황을 고른 뒤 버튼을 누르면, 실제 앱처럼 전화가 울려요. 받아서 자막과 목소리를 미리 들어보세요.</span><span data-en>Get a call made for your child. Enter a name, choose a character and a situation, then tap the button. The phone rings just like the app — answer to preview the subtitles and voice.</span></p>
 
     <div class="demo-card">
       <div class="demo-grid">
@@ -611,12 +676,16 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
 
               <!-- idle -->
               <div class="screen screen-idle is-on" data-screen="idle">
-                <div class="idle-avatar"><img id="idleAvatar" src="assets/santa.webp" width="82" height="82" alt="" loading="lazy"></div>
-                <p class="idle-title" id="idleCaller">산타 할아버지</p>
-                <p class="idle-line" id="idleLine">주영 · 👏 칭찬</p>
-                <p class="idle-desc" data-ko>이름·캐릭터·상황을 고르고 전화를 받아보세요.</p>
-                <p class="idle-desc" data-en>Pick a name, character and situation, then take the call.</p>
-                <span class="idle-ring"><span aria-hidden="true">📲</span><span data-ko>전화가 울릴 준비 완료</span><span data-en>Ready to ring</span></span>
+                <img class="call-bg idle-bg" id="idleBg" src="assets/santa.webp" alt="">
+                <div class="call-shade idle-shade"></div>
+                <div class="fg">
+                  <div class="idle-avatar"><img id="idleAvatar" src="assets/santa.webp" width="82" height="82" alt="" loading="lazy"></div>
+                  <p class="idle-title" id="idleCaller">산타 할아버지</p>
+                  <p class="idle-line" id="idleLine">주영 · 👏 칭찬</p>
+                  <p class="idle-desc" data-ko>이름·캐릭터·상황을 고르고 전화를 받아보세요.</p>
+                  <p class="idle-desc" data-en>Pick a name, character and situation, then take the call.</p>
+                  <span class="idle-ring"><span aria-hidden="true">📲</span><span data-ko>전화가 울릴 준비 완료</span><span data-en>Ready to ring</span></span>
+                </div>
               </div>
 
               <!-- ringing -->
@@ -677,7 +746,10 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
                       <button type="button" class="ctl end" id="endBtn" aria-label="통화 종료 / End call">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                       </button>
-                      <span class="ctl deco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></span>
+                      <button type="button" class="ctl" id="muteBtn" aria-pressed="true" aria-label="소리 끄기 / Mute">
+                        <svg class="ic-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+                        <svg class="ic-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="m16 9 5 5M21 9l-5 5"/></svg>
+                      </button>
                     </div>
                   </div>
                 </div>
@@ -685,29 +757,45 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
 
               <!-- ended -->
               <div class="screen screen-ended" data-screen="ended">
-                <div class="ended-check" aria-hidden="true">✓</div>
-                <p class="ended-title" data-ko>통화 종료</p>
-                <p class="ended-title" data-en>Call ended</p>
-                <p class="ended-meta" id="endedMeta">산타 할아버지 · 👏 칭찬 · 0:12</p>
-                <p class="ended-msg" data-ko>어땠어요? 앱에서는 진짜로 아이 이름을 부르는 전화가 걸려요.</p>
-                <p class="ended-msg" data-en>How was that? In the app, the call really rings and says your child’s name.</p>
-                <button type="button" class="ended-replay" id="replayBtn2"><span aria-hidden="true">🔁</span><span data-ko>다시 받아보기</span><span data-en>Play it again</span></button>
+                <img class="call-bg ended-bg" id="endedBg" src="assets/santa.webp" alt="">
+                <div class="call-shade ended-shade"></div>
+                <div class="fg">
+                  <div class="ended-head">
+                    <div class="ended-check" aria-hidden="true">✓</div>
+                    <p class="ended-title" data-ko>통화 종료</p>
+                    <p class="ended-title" data-en>Call ended</p>
+                    <p class="ended-meta" id="endedMeta">산타 할아버지 · 👏 칭찬 · 12초</p>
+                    <p class="ended-msg" data-ko>어땠어요? 앱에서는 진짜로 아이 이름을 부르는 전화가 걸려요.</p>
+                    <p class="ended-msg" data-en>How was that? In the app, the call really rings and says your child’s name.</p>
+                  </div>
+                  <div class="ended-bottom">
+                    <a class="ended-appstore" id="endedCta2" href="https://apps.apple.com/kr/app/id6839627598" rel="noopener">
+                      <svg viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5c0 26.2 4.8 53.3 14.4 81.2 12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+                      <span id="endedCtaText2">App Store에서 ‘주영’ 이름으로 걸기</span>
+                    </a>
+                    <button type="button" class="ended-replay" id="replayBtn2"><span aria-hidden="true">🔁</span><span data-ko>다시 체험하기</span><span data-en>Try it again</span></button>
+                  </div>
+                </div>
               </div>
 
               <!-- missed -->
               <div class="screen screen-missed" data-screen="missed">
-                <span class="missed-ico" aria-hidden="true">📵</span>
-                <p class="missed-title" data-ko>부재중 영상통화</p>
-                <p class="missed-title" data-en>Missed video call</p>
-                <p class="missed-msg" data-ko>벨이 30초 울렸어요.</p>
-                <p class="missed-msg" data-en>The phone rang for 30 seconds.</p>
-                <button type="button" class="ended-replay" id="ringAgainBtn"><span aria-hidden="true">🔁</span><span data-ko>다시 울리기</span><span data-en>Ring again</span></button>
+                <img class="call-bg missed-bg" id="missedBg" src="assets/santa.webp" alt="">
+                <div class="call-shade"></div>
+                <div class="fg">
+                  <span class="missed-ico" aria-hidden="true">📵</span>
+                  <p class="missed-title" data-ko>부재중 영상통화</p>
+                  <p class="missed-title" data-en>Missed video call</p>
+                  <p class="missed-msg" data-ko>벨이 30초 울렸어요.</p>
+                  <p class="missed-msg" data-en>The phone rang for 30 seconds.</p>
+                  <button type="button" class="ended-replay" id="ringAgainBtn"><span aria-hidden="true">🔁</span><span data-ko>다시 울리기</span><span data-en>Ring again</span></button>
+                </div>
               </div>
 
             </div>
           </div>
 
-          <p class="phone-note"><span data-ko>🔊 실제 캐릭터 목소리 맛보기가 재생돼요. 이름이 불리는 실제 통화는 앱에서!</span><span data-en>🔊 A short sample of the real character voice plays here. The real name-calling call is in the app.</span></p>
+          <p class="phone-note"><span data-ko>🔊 소리를 켜면 실제 캐릭터 목소리가 나와요 (아이폰은 측면 무음 모드를 해제해 주세요)</span><span data-en>🔊 Turn the sound on to hear the real character voice (on iPhone, turn off the side silent switch)</span></p>
 
           <div class="end-cta-wrap" id="endCtaWrap">
             <a class="cta end-cta" id="endCta" href="https://apps.apple.com/kr/app/id6839627598" rel="noopener">
@@ -745,7 +833,43 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
         <figcaption><b><span data-ko>왕눈이 도깨비</span><span data-en>Big-Eye Dokkaebi</span></b><small data-ko>눈 하나로 밤 마을을 지키는 무서운 도깨비</small><small data-en>One eye, a hanok village at night — the dokkaebi who means every word</small></figcaption>
       </figure>
     </div>
-    <p class="more-chars"><span data-ko>가면 도깨비 · 미국 부기맨도 곧 인사하러 와요.</span><span data-en>The Masked Dokkaebi and the American Boogeyman are joining soon.</span></p>
+    <div class="lineup">
+      <div class="lineup-head">
+        <p class="lineup-title"><span data-ko>앞으로 만날 친구들</span><span data-en>Friends on the way</span></p>
+        <p class="lineup-sub"><span data-ko>가면 도깨비와 미국 부기맨이 이번 달 말에 합류하고, 그 뒤로 매달 새 친구가 한 명씩 찾아와요.</span><span data-en>The Masked Goblin and the American Boogeyman join late December — then one new friend every month.</span></p>
+      </div>
+      <div class="lineup-soon">
+        <div class="lineup-card">
+          <span class="li-ico" aria-hidden="true">🎭</span>
+          <div>
+            <b><span data-ko>가면 도깨비</span><span data-en>Masked Goblin</span></b>
+            <small><span data-ko>어둠 속에서 묵직하게 지켜보는 도깨비</span><span data-en>A Korea–Japan goblin quietly watching from the dark</span></small>
+          </div>
+          <span class="lineup-badge"><span data-ko>12월 말</span><span data-en>Late Dec</span></span>
+        </div>
+        <div class="lineup-card">
+          <span class="li-ico" aria-hidden="true">👻</span>
+          <div>
+            <b><span data-ko>미국 부기맨</span><span data-en>American Boogeyman</span></b>
+            <small><span data-ko>옷장 문 뒤에서 지켜보는 미국 부기맨</span><span data-en>Watching from behind the closet door</span></small>
+          </div>
+          <span class="lineup-badge"><span data-ko>12월 말</span><span data-en>Late Dec</span></span>
+        </div>
+      </div>
+      <ul class="lineup-chips">
+        <li class="lineup-chip"><span class="li-ico" aria-hidden="true">🐰</span><span class="li-tx"><b><span data-ko>토끼 경찰관</span><span data-en>Rabbit Police Officer</span></b><small><span data-ko>밤새 순찰 도는, 말랑한 토끼 경찰관</span><span data-en>A soft rabbit officer on night patrol</span></small></span></li>
+        <li class="lineup-chip"><span class="li-ico" aria-hidden="true">🦁</span><span class="li-tx"><b><span data-ko>사자 경찰관</span><span data-en>Lion Police Officer</span></b><small><span data-ko>우렁찬 목소리로 용기를 주는 사자 경찰관</span><span data-en>A lion officer whose big voice gives courage</span></small></span></li>
+        <li class="lineup-chip"><span class="li-ico" aria-hidden="true">🐘</span><span class="li-tx"><b><span data-ko>코끼리 소방관</span><span data-en>Elephant Firefighter</span></b><small><span data-ko>긴 코로 불을 척척 끄는 코끼리 소방관</span><span data-en>An elephant firefighter who puts out flames with a long trunk</span></small></span></li>
+        <li class="lineup-chip"><span class="li-ico" aria-hidden="true">🦒</span><span class="li-tx"><b><span data-ko>기린 소방관</span><span data-en>Giraffe Firefighter</span></b><small><span data-ko>가장 높은 곳까지 금방 올라가는 기린 소방관</span><span data-en>A giraffe firefighter who reaches the highest windows fast</span></small></span></li>
+        <li class="lineup-chip"><span class="li-ico" aria-hidden="true">😈</span><span class="li-tx"><b><span data-ko>유럽 크람푸스</span><span data-en>European Krampus</span></b><small><span data-ko>겨울밤에 찾아오는 유럽의 장난꾸러기 몬스터</span><span data-en>A playful winter-night monster from Europe</span></small></span></li>
+        <li class="lineup-chip"><span class="li-ico" aria-hidden="true">👹</span><span class="li-tx"><b><span data-ko>일본 오니</span><span data-en>Japanese Oni</span></b><small><span data-ko>뿔 달린 얼굴로 문을 두드리는 일본 도깨비</span><span data-en>A horned goblin who knocks at the door</span></small></span></li>
+        <li class="lineup-chip"><span class="li-ico" aria-hidden="true">👺</span><span class="li-tx"><b><span data-ko>한국 도깨비</span><span data-en>Korean Dokkaebi</span></b><small><span data-ko>어둠 속에서 방망이를 든, 진짜 무서운 한국 도깨비</span><span data-en>A truly scary Korean goblin with a club in the dark</span></small></span></li>
+        <li class="lineup-chip"><span class="li-ico" aria-hidden="true">🦷</span><span class="li-tx"><b><span data-ko>이빨 요정</span><span data-en>Tooth Fairy</span></b><small><span data-ko>이 빠진 밤, 베개 밑으로 찾아오는 이빨 요정</span><span data-en>Visits under the pillow on the night a tooth falls out</span></small></span></li>
+        <li class="lineup-chip"><span class="li-ico" aria-hidden="true">🐻</span><span class="li-tx"><b><span data-ko>꿀곰 푸</span><span data-en>Honey Bear Pooh</span></b><small><span data-ko>꿀단지를 안고 어슬렁어슬렁 걷는 느긋한 꿀곰</span><span data-en>A laid-back honey bear strolling with a honey pot</span></small></span></li>
+        <li class="lineup-chip"><span class="li-ico" aria-hidden="true">🧚</span><span class="li-tx"><b><span data-ko>피터 팬</span><span data-en>Peter Pan</span></b><small><span data-ko>네버랜드에서 날아온, 영원히 자라지 않는 소년</span><span data-en>A boy who flew in from Neverland and never grows up</span></small></span></li>
+      </ul>
+      <p class="lineup-more"><span data-ko>＋ 매달 새 친구가 한 명씩 더 찾아와요</span><span data-en>+ One more new friend joins every month</span></p>
+    </div>
 
     <h3 class="subhead"><span data-ko>이런 상황에 전화해요</span><span data-en>Calls for moments like these</span></h3>
     <ul class="sit-list">
@@ -760,6 +884,13 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
     <p class="sit-list-sub"><span data-ko>산타·루돌프는 7가지 상황 전부, 왕눈이 도깨비는 선물을 뺀 6가지 훈육 상황에 전화해요.</span><span data-en>Santa and Rudolph cover all 7. The Big-Eye Dokkaebi covers the 6 discipline situations (no gift wish).</span></p>
 
     <div class="feature-grid">
+      <div class="feature feature-live">
+        <span class="fi" aria-hidden="true">🎙️</span>
+        <div>
+          <b><span class="live-mini">LIVE 양방향</span><span data-ko>폰 두 대 연결, 실시간 라이브 통화</span><span data-en>Link two phones — live two-way call</span></b>
+          <p><span data-ko>폰 두 대를 연결하면 엄마·아빠가 뒤에서 <b>대사와 타이밍을 직접 조종</b>하는 실시간 양방향 라이브가 돼요. 아이 대답에 바로 받아쳐 캐릭터 연기를 하고, 부모 목소리를 살짝 바꿔 연기하거나 ‘내 목소리 그대로’도 고를 수 있어요.</span><span data-en>Link two phones and Mom or Dad runs <b>the lines and timing from behind</b> in a real-time two-way live call. Respond to your child in the moment, with a subtly changed voice — or keep your own.</span></p>
+        </div>
+      </div>
       <div class="feature">
         <span class="fi" aria-hidden="true">🗣️</span>
         <div>
@@ -779,13 +910,6 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
         <div>
           <b><span data-ko>폰 한 대로 바로, 혼자 육아 비상통화</span><span data-en>One phone is enough</span></b>
           <p><span data-ko>상대 폰 연결 없이 폰 한 대로 바로 통화받아요. 스피커폰으로 아이와 함께 들어요.</span><span data-en>No second phone needed — take the call on one phone, on speaker, together with your child.</span></p>
-        </div>
-      </div>
-      <div class="feature">
-        <span class="fi" aria-hidden="true">📞</span>
-        <div>
-          <b><span data-ko>두 폰을 연결하면 부모가 직접 연기</span><span data-en>Link two phones and act it live</span></b>
-          <p><span data-ko>부모 목소리를 살짝 바꿔 산타·도깨비 연기를 실시간으로 해 줄 수 있어요. ‘내 목소리 그대로’도 고를 수 있어요.</span><span data-en>Link two phones and a parent can perform live with a subtly changed voice — or keep their own voice.</span></p>
         </div>
       </div>
     </div>
@@ -845,8 +969,8 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
       </details>
       <details>
         <summary><span data-ko>진짜 실시간 AI 대화인가요?</span><span data-en>Is it a real-time AI conversation?</span></summary>
-        <p class="a" data-ko>아니요. 자동으로 거는 ‘혼자 육아 비상통화’는 캐릭터별로 준비된 영상과 음성에 아이 이름을 부르는 인사를 붙여 재생하는 방식이에요. 대신 두 폰을 연결하면 부모가 목소리를 바꿔 직접 연기하며 실시간으로 통화할 수도 있어요.</p>
-        <p class="a" data-en>No. The automatic “solo-parent emergency call” plays prepared character videos and voices, with your child’s name added to the opening greeting. If you link two phones, a parent can also call in real time and act the character live with a changed voice.</p>
+        <p class="a" data-ko>아니요. 자동으로 거는 ‘혼자 육아 비상통화’는 캐릭터별로 준비된 영상과 음성에 아이 이름을 부르는 인사를 붙여 재생하는 방식이에요. 대신 폰 두 대를 연결하면 ‘실시간 양방향 라이브’가 돼요. 엄마·아빠가 뒤에서 대사와 타이밍을 직접 조종하며 목소리를 바꿔 캐릭터 연기를 하고, 아이 대답에 바로 반응할 수 있어요.</p>
+        <p class="a" data-en>No. The automatic “solo-parent emergency call” plays prepared character videos and voices, with your child’s name added to the opening greeting. If you link two phones, it becomes a real-time two-way live call: Mom or Dad runs the lines and timing from behind, acting the character with a changed voice and responding to your child in the moment.</p>
       </details>
       <details>
         <summary><span data-ko>아이 얼굴이나 목소리가 저장되나요?</span><span data-en>Is my child’s face or voice stored?</span></summary>
@@ -891,7 +1015,7 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
           <span data-ko>App Store에서 무료 다운로드</span>
           <span data-en>Download free on the App Store</span>
         </a>
-        <a class="cta ghost" href="#demo"><span aria-hidden="true">📞</span><span data-ko>다시 10초 체험해 보기</span><span data-en>Try the 10-second demo again</span></a>
+        <a class="cta ghost" href="#demo"><span aria-hidden="true">📞</span><span data-ko>10초 바로 체험하기</span><span data-en>Try 10-sec demo now</span></a>
       </div>
     </div>
   </section>
@@ -921,9 +1045,9 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
   var META = {
     ko: {
       title: '캐릭콜 (CharCall) · 칭찬은 산타, 훈육은 도깨비가 직접 전화해요',
-      desc: '아이 이름을 부르는 영상통화. 산타 할아버지와 왕눈이 도깨비가 양치·정리·잠자리·칭찬을 위해 직접 전화해요. 웹에서 10초 미리 받아보고 App Store에서 무료로 시작하세요.',
+      desc: '아이 이름을 부르는 영상통화. 산타 할아버지와 왕눈이 도깨비가 양치·정리·잠자리·칭찬을 위해 직접 전화해요. 웹에서 10초 바로 체험하고 App Store에서 무료로 시작하세요.',
       ogTitle: '캐릭콜 (CharCall) · 칭찬은 산타, 훈육은 도깨비가 직접 전화해요',
-      ogDesc: '아이 이름을 부르는 영상통화. 산타 할아버지와 왕눈이 도깨비가 직접 전화해요. 웹에서 10초 미리 받아보세요.'
+      ogDesc: '아이 이름을 부르는 영상통화. 산타 할아버지와 왕눈이 도깨비가 직접 전화해요. 웹에서 10초 바로 체험해 보세요.'
     },
     en: {
       title: 'CharCall · Santa praises, the Dokkaebi disciplines — both call by name',
@@ -1083,8 +1207,8 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
     callSec: 0,
     tickTimer: null,
     ringTimer: null,
-    ringAudio: null,
-    greetAudio: null
+    soundOn: true,
+    unlocked: false
   };
 
   /* ---------------- elements ---------------- */
@@ -1095,6 +1219,7 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
     sitNote: $('sitNote'),
     startBtn: $('startCallBtn'),
     idleAvatar: $('idleAvatar'),
+    idleBg: $('idleBg'),
     idleCaller: $('idleCaller'),
     idleLine: $('idleLine'),
     ringBg: $('ringBg'),
@@ -1112,6 +1237,11 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
     skipBtn: $('skipLine'),
     endBtn: $('endBtn'),
     endedMeta: $('endedMeta'),
+    endedBg: $('endedBg'),
+    missedBg: $('missedBg'),
+    endedCta2: $('endedCta2'),
+    endedCtaText2: $('endedCtaText2'),
+    muteBtn: $('muteBtn'),
     replayBtn2: $('replayBtn2'),
     ringAgainBtn: $('ringAgainBtn'),
     endCtaWrap: $('endCtaWrap'),
@@ -1225,6 +1355,7 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
   /* ---------------- idle preview ---------------- */
   function updateIdle() {
     els.idleAvatar.src = AVATAR[state.char];
+    if (els.idleBg) els.idleBg.src = AVATAR[state.char];
     els.idleCaller.textContent = UI[lang].caller[state.char];
     els.idleLine.textContent = (state.name || UI[lang].defaultName) + ' · ' + sitLabel(lang, state.sit);
   }
@@ -1260,39 +1391,86 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
   }
 
   /* ---------------- audio ---------------- */
-  function getRingAudio() {
-    if (!state.ringAudio) {
-      try {
-        state.ringAudio = new Audio(AUDIO.ring);
-        state.ringAudio.loop = true;
-        state.ringAudio.volume = 0.6;
-        state.ringAudio.preload = 'auto';
-      } catch (e) { state.ringAudio = null; }
+  var AUDIO_EL = {
+    ring: $('auRing'),
+    santa: $('auVoiceSanta'),
+    dokkaebi: $('auVoiceDokkaebi')
+  };
+  function applySoundState() {
+    var keys = ['ring', 'santa', 'dokkaebi'];
+    for (var i = 0; i < keys.length; i++) {
+      var a = AUDIO_EL[keys[i]];
+      if (a) { try { a.muted = !state.soundOn; } catch (e) {} }
     }
-    return state.ringAudio;
+    if (els.muteBtn) {
+      els.muteBtn.setAttribute('aria-pressed', state.soundOn ? 'true' : 'false');
+      if (state.soundOn) els.muteBtn.classList.remove('is-off');
+      else els.muteBtn.classList.add('is-off');
+      els.muteBtn.setAttribute('aria-label', state.soundOn ? '소리 끄기 / Mute' : '소리 켜기 / Unmute');
+    }
   }
   function playRing() {
-    var a = getRingAudio();
+    var a = AUDIO_EL.ring;
     if (!a) return;
-    try { a.pause(); a.currentTime = 0; var p = a.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {}
+    try {
+      a.pause();
+      a.currentTime = 0;
+      a.loop = true;
+      a.volume = 0.6;
+      a.muted = !state.soundOn;
+      var p = a.play();
+      if (p && p.catch) p.catch(function () {});
+    } catch (e) {}
     var canVibe = !!(navigator.vibrate) && !(navigator.userActivation && navigator.userActivation.hasBeenActive === false);
     if (canVibe) { try { navigator.vibrate([420, 180, 420, 180, 700]); state.vibrating = true; } catch (e) {} }
   }
+  // Called synchronously inside the tap handler so iOS Safari / in-app webviews unlock audio.
+  function unlockVoices() {
+    var keys = ['santa', 'dokkaebi'];
+    for (var i = 0; i < keys.length; i++) {
+      var v = AUDIO_EL[keys[i]];
+      if (!v) continue;
+      try {
+        v.pause();
+        v.currentTime = 0;
+        v.volume = 1;
+        v.muted = !state.soundOn;
+        var p = v.play();
+        if (p && p.then) {
+          p.then(function () {
+            try { this.pause(); this.currentTime = 0; } catch (e) {}
+          }.bind(v)).catch(function () {});
+        } else {
+          v.pause(); v.currentTime = 0;
+        }
+      } catch (e) {}
+    }
+    state.unlocked = true;
+  }
   function stopRing() {
-    if (state.ringAudio) { try { state.ringAudio.pause(); state.ringAudio.currentTime = 0; } catch (e) {} }
+    var a = AUDIO_EL.ring;
+    if (a) { try { a.pause(); a.currentTime = 0; } catch (e) {} }
     if (state.vibrating) { state.vibrating = false; if (navigator.vibrate) { try { navigator.vibrate(0); } catch (e) {} } }
   }
   function playGreeting(char) {
     try {
-      if (state.greetAudio) { state.greetAudio.pause(); }
-      state.greetAudio = new Audio(AUDIO[char]);
-      state.greetAudio.volume = 1;
-      var p = state.greetAudio.play();
+      stopGreeting();
+      var a = AUDIO_EL[char];
+      if (!a) return;
+      a.pause();
+      a.currentTime = 0;
+      a.volume = 1;
+      a.muted = !state.soundOn;
+      var p = a.play();
       if (p && p.catch) p.catch(function () {});
     } catch (e) {}
   }
   function stopGreeting() {
-    if (state.greetAudio) { try { state.greetAudio.pause(); } catch (e) {} }
+    var keys = ['santa', 'dokkaebi'];
+    for (var i = 0; i < keys.length; i++) {
+      var a = AUDIO_EL[keys[i]];
+      if (a) { try { a.pause(); a.currentTime = 0; } catch (e) {} }
+    }
   }
 
   /* ---------------- timers ---------------- */
@@ -1308,6 +1486,8 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
     var n = state.name || UI[lang].defaultName;
     if (els.endCtaText) els.endCtaText.textContent = UI[lang].endCta(n);
     if (els.endCta) els.endCta.setAttribute('href', STORE[lang]);
+    if (els.endedCtaText2) els.endedCtaText2.textContent = UI[lang].endCta(n);
+    if (els.endedCta2) els.endedCta2.setAttribute('href', STORE[lang]);
   }
 
   function resetCall(silent) {
@@ -1351,11 +1531,14 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
     els.pipLetter.textContent = Array.from(name)[0] || '?';
     els.subWho.textContent = EMOJI[state.char] + ' ' + who;
     els.subText.textContent = '';
+    if (els.missedBg) els.missedBg.src = AVATAR[state.char];
+    if (els.endedBg) els.endedBg.src = AVATAR[state.char];
     els.subDots.innerHTML = '';
     for (var i = 0; i < state.lines.length; i++) els.subDots.appendChild(document.createElement('i'));
 
     els.endCtaWrap.classList.remove('is-on');
     showScreen('ringing');
+    unlockVoices();
     playRing();
 
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1392,6 +1575,7 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
     if (state.phase !== 'ringing') return;
     clearTimers();
     stopRing();
+    playGreeting(state.char);
     state.phase = 'call';
     state.callSec = 0;
     showScreen('call');
@@ -1401,7 +1585,6 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
       var m = Math.floor(state.callSec / 60), s = state.callSec % 60;
       els.callTimer.textContent = (m < 10 ? '0' + m : '' + m) + ':' + (s < 10 ? '0' + s : '' + s);
     }, 1000);
-    playGreeting(state.char);
     showLine(0);
   }
 
@@ -1445,13 +1628,14 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
     state.phase = 'ended';
     var sec = Math.max(1, state.callSec);
     els.endedMeta.textContent = UI[lang].endedMeta(UI[lang].caller[state.char], sitLabel(lang, state.sit), sec);
+    if (els.endedBg) els.endedBg.src = AVATAR[state.char];
     showScreen('ended');
     updateEndCta();
     els.endCtaWrap.classList.add('is-on');
     if (window.matchMedia && window.matchMedia('(max-width: 860px)').matches) {
       var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       setTimeout(function () {
-        try { els.endCtaWrap.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' }); } catch (e) {}
+        try { els.phone.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' }); } catch (e) {}
       }, 120);
     }
   }
@@ -1471,6 +1655,12 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
   els.skipBtn.addEventListener('click', skipLine);
   els.replayBtn2.addEventListener('click', startRinging);
   els.ringAgainBtn.addEventListener('click', startRinging);
+  if (els.muteBtn) {
+    els.muteBtn.addEventListener('click', function () {
+      state.soundOn = !state.soundOn;
+      applySoundState();
+    });
+  }
 
   // when a screen is hidden mid-call, make sure audio stops
   document.addEventListener('visibilitychange', function () {
@@ -1482,6 +1672,7 @@ footer a{color:#9FADD0;text-decoration:underline;text-underline-offset:2px}
   /* ---------------- init ---------------- */
   state.name = UI[lang].defaultName;
   els.nameInput.value = state.name;
+  applySoundState();
   renderChips();
   updateIdle();
   updateEndCta();
